@@ -1,0 +1,20 @@
+HOROLOGY 
+130 
+mounted  on  the  centre  arbor  of  this  secondary  is  a   snail, 
+S,  shown  in  Fig.  56.  Two  spring  contacts,  Cj,  C^,  are 
+normally  held  open  with  their  outer  springs.  Pi,  P^,  resting 
+equidistantly  apart  on  the  edge  of  the  snail.  The  contacts 
+are  connected  to  the  respective  solenoids  of  the  reverser,  R, 
+in  series  with  which  is  included  the  relay,  L.  With  every 
+half  revolution  of  the  snail,  therefore,  contact  is  made  at  Ci 
+and  C2,  the  current  flows  through  the  relay  and  the  rocker 
+armature  of  the  reverser  changes  over,  breaking  the  circuit 
+in  the  process.  The  remaining  secondaries,  K,  of  the 
+system  are  simply  connected  in  parallel  with  the  relay 
+contacts,  T,  current  being  supplied  from  an  independent 
+battery. 
+Synchronising.  Electrical  attachments  for  the  purpose 
+of  synchronising  the  hands  of  mechanical  clocks  were 
+devised  far  back  in  the  commercial  history  of  electrical 
+clocks.  They  have,  however,  been  to  a   large  extent  super- 
+seded by  the  direct  connection  now  formed  between

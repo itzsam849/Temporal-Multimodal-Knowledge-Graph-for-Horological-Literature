@@ -1,0 +1,31 @@
+44 
+HOROLOGY 
+and  the  time  for  a   single  beat  (fY)  is  w   
+v-r  It  should  be 
+noted  that  the  value  of  g  varies  according  to  the  latitude 
+and  elevation  above  sea  level  of  the  place  concerned.  In 
+England  it  is  taken  as  32*2  feet  per  second  per  second. 
+The  length  I   of  the  pendulum  must  then  be  expressed  in 
+feet. 
+Examples. — (1)  Required  the  length  of  a   seconds  pendulum. 
+From  the  formula  T 
+1 
+I 
+The  working  out  of  an  example  to  find  an  unknown  length 
+of  a  pendulum  can  be  simplified  in  some  cases  by  noting 
+that  in  the  formula — 
+TT  and  g   are  both  constants,  so  that — 
+Toz  ^   
+I 
+or  oc  /. 
+Therefore,  knowing  the  length  of  a   seconds  pendulum, 
+the  length  of  any  other  pendulum  can  be  determined  simply 
+by  ratio. 
+=   7T'\j‘ 
+’  ^   '32-2 
+32-2 
+_   32-2 
+=   32:^  ft. 
+ft. 
+9-8696 
+3-262  ft.  or  39-14  ins.

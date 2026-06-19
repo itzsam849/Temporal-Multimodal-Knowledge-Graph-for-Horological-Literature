@@ -1,0 +1,37 @@
+SUPPLEMENT 
+1^3 
+profile,  whilst  in  low-numbered  wheels  or  pinions  the  teeth 
+become  bulged  and  weak  at  the  roots.  This  can  be  reduced 
+by  making  the  pressure  angle  of  the  teeth  larger,  to  20  or 
+25  degrees  instead  of  the  more  regular  15  or  degrees. 
+Increasing  the  pressure  angle,  however,  increases  also  the 
+tendency  of  wheels  to  force  one  jinother  apart,  though  up 
+to  1 7' 5  
+degrees  this  ismot  regarded  as  detrimental,  which  it 
+is  at  20  degrees  or  more.  The  pressure  angle  of  any  pair  of 
+wheels  and  pinions  must  be  the  same — that  is  to  say,  if*  a 
+pinion  is  made  to  the  pressure  angle  of  25  degrees,  the  wheel 
+gearing  with  it  must  have  teeth  of  the  same  pressure  angle! 
+It  is,  however,  important  to  note  that  as  the  path  of  the 
+cutter  teeth  does  not  lie  in  a   plane,  but  in  a   spiral  or  screw, 
+there  is  interference  between  the  cutter  and  the  sides  of  the 
+teeth  being  formed.  This  is# more  pronounced  in  thick 
+wheels,  for  which  the  method  is  not  suitable.  Neither  is  it 
+suitable  for  very  fine  pitches,  and  there  is  always  roughness 
+of  the  sides  and  acting  faces  of  the  teeth.  Interference  is 
+minimised  by  inclining  the  axis  of  the  bobbing  cutter  so 
+that  the  cutting  edges  which  are  spiral  in  relation  to  the 
+axis  approach  the  plane  of  the  blanks  at  right  angles,  and 
+also  by  using  hobs  of  large  diameter  so  that  the  peripheral 
+path  of  the  cutting  edges  deviates  as  little  as  possible  from  a 
+straight  line.  In  the  case  of  pinions,  traces  of  interference 
+are  removed  by  subsequent  polishing. 
+The  small  number  of  cutters  required  and  rapidity  of 
+production  render  the  process  far  less  costly  than  the 
+milling  method,  whilst  the  theoretical  accuracy  of  the  curves 
+is  particularly  good.  One  cutter  for  each  pitch  is  all  that  is 
+needed  for  gears  of  any  number  from  12  upwards.  In  the 
+milling  process  a   range  of  8  cutters  for  involute  and  24  for 
+epicycloidal  teeth  are  required  for  numbers  from  12  to  300 
+of  any  one  pitch,  and  then  only  one  number  of  teeth  in 
+each  range  is  of  correct  theoretical  formation.  For  instance.

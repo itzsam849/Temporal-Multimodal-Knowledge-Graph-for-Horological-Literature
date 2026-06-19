@@ -1,0 +1,26 @@
+1S2 
+HOROLOGY 
+to  drive  the  motion  work  slightly  in  advance  of  the  pre- 
+determined signals  of  the  primary.  Assuming  that  these 
+occur  every  half  minute,  the  “   waiting-train  ”   covers  the 
+distance  in  about  27  seconds.  The  pendulum,  in  vibrating, 
+pulls  over  a   count  wheel,  E,  carrying  the  pin,  F,  which  at 
+the  end  of  each  revolution  of  the  wheel  raises  the  bell- 
+crank  lever,  C,  Q,  over  the  notched  armature,  Z),  and  into 
+the  path  of  the  pawl.  A,  so  that  the  wheel  is  subsequently 
+prevented  from  advancing.  At  the  precise  instant  of  the 
+half  minute,  the  notched  armature,  D,  is  attracted  at  the 
+signal  from  the  primary  to  the  coil,  D^,  thereby  releasing 
+the  lever,  C,  C^,  and  liberating  the  pawl,  A,  to  recommence 
+advancing  the  count  wheel  through  which  the  motion 
+work  is  driven.  The  click,  B,  prevents  back-action. 
+Many  are  the  devices  which  may  form  part  of  a   secondary 
+circuit,  but  they  are  too  numerous  to  be  detailed  here. 
+Factory  time  recorders,  idle-machine  recorders,  warning 
+signals  of  different  descriptions  all  come  under  this  category, 
+and  the  ever  increasing  present  day  demand  for  such 
+instruments  enhances  enormously  the  importance  of  what, 
+at  the  commencement  of  this  chapter,  it  was  desired  to 
+emphasise — namely,  that  electrical  clocks  were  now  to  be 
+regarded  as  having  assumed  a   most  prominent  and  pro- 
+spective branch  of  the  science  of  horology.

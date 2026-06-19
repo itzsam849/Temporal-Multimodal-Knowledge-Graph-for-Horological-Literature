@@ -1,0 +1,35 @@
+WATCH  ESCAPEMENTS 
+poise.  The  dimensions  given  in  the  figure  will  make  it 
+possible  to  compare  this  design  with  that  of  Fig.  79.  It 
+will  be  noticed  that  the  impulse  faces  are  no  longer  tangents 
+to  a   common  circle.  The  palltt  staff  centre  in  this  case  is 
+situated  at  the  intersection  of  tangents  to  the  60°  lines 
+OA  and  OA^. 
+Whilst  escapements  with  circular  pallets  are  not  often 
+met  with  and  those  with  equidistant  lockings  are  reserved 
+for  highest  grades,  the  vast  majority  of  watches  are  now 
+fitted  with  escapements  which  may  be  regarded  as  a   com- 
+promise between  the  two.  These  are  known  as  having 
+“   semi-equidistant  lockings.”  Shown  in  Fig.  8oi,  it  will 
+be  seen  that  the  action  is  not  strictly  semi-equidistant  but 
+the  distribution  of  the  6°  allowance  for  pallet  width  is 
+one-third  and  two-thirds  on  each  side  of  the  60°  lines  OA, 
+OAy ;   that  is  2°  on  the  left  and  4°  on  the  right.  4°  only 
+is  allowed  for  the  top  of  the  tooth  so  that  there  is  a   total 
+tooth  and  pallet  angle  of  10*^  instead  of  11°.  From  the 
+pallet  centre  the  lever  arc  of  10°  is  distributed  rather 
+differently ;  3-2°  for  the  inclination  of  the  tooth,  i\°  for 
+locking  and  5°  for  impulse.  By  this  method  of  distribution 
+greater  latitude  is  possible  for  obtaining  a  good  action  with 
+less  exactness  of  construction. 
+Pin-pallet  Lever  Escapement.  This  is  a   third  form 
+of  lever  escapement,  but  is  met  with  only  in  very  common 
+watches  and  alarum  clocks.  Impulse  amounting  to  about 
+2°  or  3°  is  provided  by  the  inclination  of  the  wheel  teeth 
+acting  upon  pallets  which  are  ordinary  steel  pins.  A 
+lever  arc  of  ll°  is  usual  and  this  is  distributed  between  the 
+pallet  pin  and  the  wheel  to  the  extent  of  22°  and  8^°  respec- 
+tively. Although  many  clocks  and  watches  that  are  con- 
+structed with  this  escapement  are  capable  of  limited 
+accuracy,  the  fact  that  draw  has  to  be  provided  on  both 
+pallets  by  undercutting  the  wheel  teeth  to  an  angle  of

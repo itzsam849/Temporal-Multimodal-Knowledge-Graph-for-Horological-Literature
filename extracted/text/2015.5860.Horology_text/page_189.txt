@@ -1,0 +1,35 @@
+162  HOROLOGY 
+compensation  will  be  incomplete,  and  the  rate  will  show 
+the  middle-temperature  error  common  to  most  forms  of 
+compensation. 
+This  fact  is  illustrated*  in  Fig.  yoh,  where  over  a   range 
+of  temperature  between  o°  and  30°  C.,  the  effect  of  a 
+decreasing  modulus  of  elasticity  in  a   steel  balance-spring 
+is  shown  by  the  curve  OE,  whilst  the  effect  of  expansion 
+on  the  brass  and  steel  in  the  compensation  is  indicated  by 
+OB  and  OS  respectively.  The  effect  of  expansion  on  these 
+metals  combined,  which  represents  the  actual  compensation 
+factor  of  the  balance,  is  the  algebraic  difference  between 
+the  two  and  is  shown  by  the  curve  OA.  Although  the 
+relative  inclination  of  OB  and  OS  differs  considerably  the 
+squared  terms  in  their  respective  expressions  are  almost 
+equal,  so  that  OA  becomes  practically  a   straight  line,  the 
+inclination  of  which  may  be  varied  but  not  the  form  by 
+altering  the  dimensions  of  the  bimetallic  rim  or  by  changing 
+the  position  of  the  rating  screws.  The  rate  of  a   watch 
+thus  compensated  is  determined  by  the  algebraic  mean, 
+OM,  between  the  factor  of  error,  OE,  and  the  factor  of 
+compensation  OA,  so  that,  by  comparing  this  with  the 
+true  mean,  the  uniformity  of  the  rate  can  be  observed.  It 
+will  be  noticed  that  OM,  coincides  with  the  true  mean  at 
+O,  the  one  extreme  of  the  temperature,  and  cuts  it  at  the 
+other,  shown  as  30°,  but  at  intermediate  temperatures 
+there  is  a   distinct  departure  from  the  true  mean.  This 
+fact  indicates  at  once  that  the  rate  is  affected  through 
+incomplete  elimination  of  the  squared  value  in  the  respective 
+expressions  and  accounts  for  “   middle-temperature  ”   error 
+which  at  its  maximum  amounts  to  about  2   secs,  per  day 
+with  this  form  of  compensation. 
+Dr.  Guillaume  further  demonstrated  that  the  error  was 
+lessened  considerably  by  employing  a  bimetallic  rim  of 
+brass  and  nickel-steel  in.  place  of  brass  and  steel.  This

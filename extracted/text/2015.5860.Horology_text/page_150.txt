@@ -1,0 +1,19 @@
+ELECTRICAL  CLOCKS 
+Foucault  currents.  The  eminent  French  physicist,  Jean 
+Foucault  (1819-68),  discovered  that  if  a   metallic  mass  lay 
+in  a   magnetic  field  of  varying  intensity,  electrical  currents 
+were  induced  in  that  mass.  In  Fdry’s  application  of  this 
+phenomenon,  two  pendulums  are  used,  having  the  same 
+time  of  vibration,  and  suspended  in  line  with  each  other. 
+At  the  bottom  of  one,  (Fig.  51),  is  a   copper  ring,  C,  to 
+admit  the  extremity  of  an  arm  of  a   horse-shoe  magnet. 
+Fig.  51. — Illustrating  the  F^ry  principle  of  impelling  a   pendulum. 
+which  is  attached  horizontally  below  the  bob  of  the  second 
+pendulum,  as  shown.  The  other  arm  of  the  horse-shoe 
+magnet  passes  in  and  out  of  a   solenoid,  M,  as  the  pendulum, 
+Pi,  vibrates.  During  the  vibration  of  the  pendulum,  P2, 
+contact  is  made  alternately  with  the  springs.  Si,  S2.  Contact 
+with  S2  closes  the  circuit  through  the  secondaries,  whilst 
+contact  with  Si  closes  the  current  from  the  battery, 
+through  the  solenoid,  M,  which  attracts  the  one  arm  of  the 
+magnet,  the  other  entering  the  copper  ring  on  the  pendulum,

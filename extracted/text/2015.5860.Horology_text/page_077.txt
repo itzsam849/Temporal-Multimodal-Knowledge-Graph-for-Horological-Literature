@@ -1,0 +1,36 @@
+S8  HOROLOGY 
+arbor,  by  which  it  is  controlled,  for  the  purj)ose  of  record- 
+ing hours. 
+From  previous  reference  to  the  behaviour  of  the  pendulum 
+and  escapement,  the  importance  of  maintaining  uniformity 
+of  driving  force  throughout  the  train  will  be  readily  realised. 
+Also,  where  so  many  moving  parts  are  involved,  friction  must 
+be  reduced  to  an  absolute  minimum,  otherwise  the  requisite 
+driving  force  has  to  be  increased  and  wear  becomes  serious. 
+The  greatest  care,  therefore,  must  be  taken  in  determining 
+the  most  suitable  arrangement  and  form  of  gearing. 
+When  two  toothed  wheels  are  in  correct  engagement, 
+the  number  of  revolutions  made  by  the  follower  to  one 
+turn  of  the  driver  is  equal  to  the  number  of  teeth  in  the 
+driver  divided  by  the  number  of  teeth  in  the  follower.  In 
+the  case  where  there  is  a   series  of  drivers  and  followers 
+the  product  of  the  former  is  divided  by  the  product  of  the 
+latter  to  determine  the  number  of  revolutions  made  by  the 
+last  follower  to  one  of  the  first  driver.  In  the  train  of  a 
+clock,  the  escape  pinion  must  make  6o  turns  to  one  of  the 
+centre  wheel  if  the  escape  pinion  arbor  has  to  carry  a 
+seconds  hand,  so  that  in  the  form  of  an  equation  we  may 
+put  it  thus  *   ; — 
+Centre  wheel  X   Third  wheel  ^ 
+Third  pinion  x   Escape  pinion  ~ 
+To  go  a   step  farther,  we  may  say  that  : — 
+No.  of  vibrations  of  the  pendulum  per  hour 
+Centre  X   Third  x   Escape  wheels  X   2 
+~   Third  X   Escape  pinions 
+*   This  and  the  following  equations  are  written  with  abbreviated  terms  as 
+generally  employed  in  practice.  For  the  sake  of  completeness,  and  to  make 
+matters  clear  to  students,  it  should  be  noted  that  Centre  wheel  X   Third 
+\Yheel  means  the  product  of  the  number  of  teeth  in  the  centre  wheel  multiplied 
+by  the  number  of  teeth  in  the  third  wheel ;   similarly,  Third  pinion  X 
+Escape  pinion  means  the  product  of  the  number  of  leaves  in  the  third  and 
+escape  pinions,  and  so  on.

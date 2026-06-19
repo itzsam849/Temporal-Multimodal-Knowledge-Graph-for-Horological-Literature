@@ -1,0 +1,34 @@
+HOROLOGY 
+148 
+A   balance  rotates  about  an  axis  perpendicular  to  its 
+plane,  consequently  its  rate  of  motion  is  angular  velocity, 
+and  its  rate  of  change  in  velocity  is  angular  acceleration. 
+In  the  case  of  a   body  moving  along  a   straight  line,  the 
+force  impelling  the  body,  or  the  resistance  the  body  offers 
+to  motion,  equals  the  mass  of  the  body  multiplied  by  the 
+acceleration,  but  in  a   rotating  body  the  moment  of  the 
+force  equals  the  moment  of  inertia,  7,  multiplied  by  the 
+angular  acceleration,  a.  Supposing  the  body  to  consist  of 
+many  particles  of  masses,  wii,  m^,  W3,  etc.,  at  distances 
+r-i,  f2>  ^8>  etc.,  from  the  axis  of  rotation,  then  the  resistances 
+offered  by  the  particles  will  be  mir-yot.,  m^r^cc,  etc., 
+a   being  the  angular  acceleration,  and  the  moments  of 
+resistance  or  the  “   turning  moments  ”   will  be  {myTyO.  x   rj) 
+or  MyTyv.,  etc. 
+It  will  be  seen  that  the  angular  acceleration  is  a   common 
+factor,  so  that  the  total  resistance  offered  by  the  body  will 
+be  <t.{myr-^  +   +   ).  The  expression  in  brackets 
+is  the  moment  of  inertia,  7,  of  the  body,  comprising  the 
+sum  of  the  moments  of  inertia  of  each  separate  particle. 
+Thus  the  moment  of  inertia  varies  as  to  the  square 
+of  the  distance  of  the  particle  from  the  axis  of  rotation. 
+Suppose  that  the  total  mass,  M,  of  the  rotating  body 
+be  concentrated  at  a   radius  k  such  that  Mk^  =   7,  then 
+the  radius  k  is  called  the  “   radius  of  gyration  ”   and,  by 
+transposing  the  above  expression  : — 
+Such  are  the  characteristic  properties  of  the  balance  ;   now 
+let  us  turn  to  the  balance-spring.  It  must  not  be  forgotten 
+that  the  behaviour  of  the  elastic  property  of  the  spring 
+under  varying  temperature  is  the  principal  cause  of  in- 
+accuracies in  the  time  of  vibration  of  the  balance. 
+Elasticity  enables  a   material  to  undergo  distortion

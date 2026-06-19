@@ -1,0 +1,19 @@
+ELECTRICAL  CLOCKS 
+Steuart’s  Continuous-motion  Clock.  The  latest 
+development  in  motor-wound  clocks  is  the  ingenious 
+mechanism  known  as  the  Steuart  continuous-motion  clock, 
+the  principle  of  which  is  illustrated  in  Fig.  48.  Behind 
+the  pendulum  two  gravity  arms,  A,  By  are  pivoted  on  the 
+line  of  centres  and  at  the  bending  line  of  the  suspension 
+spring.  The  arm,  B,  carries  the  disc,  W,  mounted  just 
+below  the  centre,  which  acts  as  the  gravity-weight,  keeping 
+Fig.  48. — Steuart*s  continuous  motion  clock. 
+the  disc,  W,  in  contact  with  the  eccentric  cam,  C.  The 
+latter  rotates  on  the  arbor  of  a   wheel  pivoted  behind  the 
+pendulum,  on  the  line  of  centres,  and  is  driven  by  a   pinion 
+on  the  shaft  of  an  electric  motor.  The  motor  is  in  con- 
+tinuous motion,  though  the  supply  of  current  is  inter- 
+mittent. Impulse  is  given  to  the  pendulum  whilst  swinging 
+to  the  right  through  contact  with  a  pin,  P,  which  projects 
+from  the  gravity  arm,  A.  When  the  extremity  of  the 
+gravity  arm.  A,  reaches  the  adjustable  stop  and  contact.

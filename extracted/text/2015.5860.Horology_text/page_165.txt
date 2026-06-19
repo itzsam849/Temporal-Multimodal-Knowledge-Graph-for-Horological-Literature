@@ -1,0 +1,30 @@
+CHAPTER  XII 
+WATCH  TRAINS 
+Calculation  of  Watch  Trains. — In  watches  the  time- 
+keeping medium  is  the  balance  and  balance-spring,  in 
+contrast  to  the  pendulum  of  a   clock.  The  balance  performs 
+the  arcs  or  vibrations  of  some  definite  duration  just  as  the 
+pendulum,  but  much  more  frequent.  The  vast  majority 
+of  watches  in  general  use  have  balances  which  make  1 8,000 
+vibrations,  to  and  fro,  in  an  hour — that  amounts  to  5 
+every  second.  Each  vibration  releases  a   tooth  of  the  escape 
+wheel  from  one  of  the  two  pallets,  so  that  it  will  easily  be 
+seen  that  an  additional  wheel  and  pinion  is  necessary  in  a 
+watch  to  the  number  found  in  a   clock,  to  meet  the  needs 
+of  the  more  frequent  vibrations.  This  is  known  as  the 
+“   fourth  wheel  and  pinion  ”   and,  in  most  cases,  it  is 
+designed  to  make  one  revolution  in  a   minute.  The  pinion 
+is  often  provided  with  a   long  pivot  to  come  through  the 
+dial  and  carry  a   seconds  hand.  Taking  the  case  of  the 
+18,000  train,  the  escape  wheel  has  15  teeth,  and  as  each 
+tooth  is  checked  in  turn  by  both  pallets  it  takes  30  vibra- 
+tions of  the  balance  to  allow  the  wheel  to  make  a   complete 
+rotation,  which  is  equal  to  one-tenth  of  a   minute  or  6 
+seconds.  The  fourth  wheel,  if  required  to  go  round  once 
+a   minute,  has,  therefore,  to  give  a   ratio  of  i  to  10 — ^which 
+means  that,  given  an  escape  pinion  of  6,  7  or  8,  a  fourth 
+wheel  is  required  of  60,  70  or  80  respectively.  In  the  case 
+of  a   14,400  train,  which  beats  4  to  the  second  instead  of  5, 
+the  ratio  is  i  to  8,  so  that,  with  an  escape  pinion  of  6,  7 
+or  8,  the  fourth  wheel  is  48,  56  or  64  respectively.  In  the 
+138

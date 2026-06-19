@@ -1,0 +1,36 @@
+HOROLOGY 
+178 
+teeth  through  an  angle  of  9°  on  either  side  of  the  line  ol 
+centres,  ab^  but  5°  are  allowed  for  drop  and  3°  for  clearance, 
+so  that,  although  this  intersection  makes  a   total  angle  of  40° 
+with  the  roller,  the  actual  angle  of  impulse  is  only  32°. 
+During  alternate  beats,  therefore,  the  balance  receives 
+72°  of  impulse  from  the  locking  tooth  and  32°  from  the 
+impulse  tooth,  making  the  complete  angle  of  impulse 
+104°.  The  angular  distance  between  the  locking  face 
+of  the  ruby  roller  and  that  of  the  impulse  pallet  is  relative 
+and  in  practice  permits  of  slight  adjustment.  In  the 
+drawing  they  are  separated  by  an  angle  of  51°,  that  is, 
+36°  +   20°  =   56°,  representing  the  total  intersection  up 
+to  the  line  of  centres,  less  the  5°  which  are  allowed  for  drop. 
+6°  covers  the  width  of  the  impulse  pallet. 
+The  flanks  of  the  locking  teeth  are  tapered  from  the  tips 
+at  an  angle  of  6°  on  either  side  of  the  radius,  whilst  the 
+impulse  teeth  are  undercut  20°  with  backs  inclined  at  30°. 
+In  both  cases  is  allowed  for  the  tops  of  the  teeth. 
+Lever  Escapements.  Whatever  merits  may  be  claimed 
+for  frictional-rest  escapements,  one  thing  is  clear,  that,  as  to 
+time-keeping  properties,  they  cannot  attain  to  those  of 
+detached  escapements.  This  is  by  no  means  surprising,  as 
+one  of  the  essential  features  of  accurate  performance  is  that 
+the  balance  and  spring  should  possess  the  greatest  possible 
+freedom  of  motion,  unhampered  by  any  interference  arising 
+from  deficient  construction  of  the  train.  The  lever 
+escapement,  as  it  is  to-day,  approaches  this  desirable 
+condition  to  a  remarkable  degree.  Within  the  limits 
+possible  in  actual  practice  it  is  hard  to  imagine  anything 
+so  closely  realising  the  theoretical  purpose.  The  principle 
+is  accredited  to  the  eminent  horologist  Thomas  Mudge 
+(1715-1794).  Nevertheless,  it  was  the  result  of  numerous 
+•applications  of  his  ideas  by  other  watchmakers  that  the 
+modern  designs  and  proportions  of  tbe  escapement  have

@@ -1,0 +1,37 @@
+WEIGHT-DRIVEN  CLOCKS 
+any  stage  of  this  progress  the  actual  amount  of  work  done 
+is  the  same,  but  for  the  loss  through  friction,  because  as  the 
+force  is  reduced  the  distance  traversed  by  the  acting  part 
+is  proportionately  greater  for  any  given  time. 
+To  ensure  that  this  condition  prevails  throughout  the 
+train,  it  is  essential  that  the  moments  of  the  forces  at  the 
+acting  points  should  be  equal.  The  moment  of  a   force  is 
+the  tendency  of  the  force  to  rotate  a   body  to  which  it  is 
+applied  and  is  the  product  of  the  magnitude  of  the  force  and 
+its  leverage  or  its  perpendicular  distance  from  the  axis 
+of  rotation. 
+In  Fig.  28  the  moment  of  the  force  acting  on  the  barrel 
+edge  at  A   equals  the  distance  or  radius,  OA  multiplied  by 
+the  weight,  w,  but  at  the  great  wheel  teeth,  B,  the  moment 
+of  the  force  will  be  OB  x   
+/,  so  that  if  OA  is  two-thirds  of 
+the  distance  OB,  then  the  force,  /,  acting  at  B   will  amount 
+only  to  two-thirds  of  the  weight,  tv,  in  order  that  the 
+moments  may  remain  equal. 
+Thus, 
+Moment  aX  B   —   moment  at  A 
+that  is,  /  
+X   OB  =   w   X   OA 
+but,  OA  =   %OB 
+hence  /  
+=   ‘f^w. 
+The  actual  amount  of  work  done  (=  Force  X   Distance) 
+is  the  same  in  both  cases,  because  the  distance  traversed  by 
+the  great  wheel  teeth  is  proportionately  greater  than  that 
+traversed  by  the  barrel  edge  during  a   given  time. 
+Thus,  the  work  done,  W,  for  one  revolution  of  the  barrel 
+is  equal  to  the  weight,  tv,  multiplied  by  the  cireumference, 
+■nd,  but  for  one  revolution  of  the  great  wheel  the  circum- 
+ference is  li  times  greater  and  the  force  is  \tv,  so  that  the 
+work  done  is  the  same. 
+Throughout  a   clock  train,  the  force  is  applied  at  the

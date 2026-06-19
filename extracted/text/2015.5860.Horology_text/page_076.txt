@@ -1,0 +1,31 @@
+CHAPTER  V 
+TRAINS,  MOTION  WORKS  AND  GEARING 
+The  Train.  The  “   train  ”   of  a   clockwork  mechanism 
+has  an  important  part  to  play.  It  is  the  means  of  com- 
+munication, by  a   series  of  toothed  wheels,  between  the 
+driving  force  of  a   weight  or  mainspring  and  the  escapement. 
+Simultaneously  with  the  transmission  of  driving  force,  tht 
+speeds  of  the  moving  parts  are  distributed  in  such  a   way 
+as  to  differentiate  between  minutes,  seconds  or  any  con- 
+venient intervals  of  time.  The  series  of  wheels  alternates 
+between  high  numbers  and  low  numbers  of  teeth  in  order 
+to  increase  the  respective  speeds  of  rotation.  Wheels 
+which  possess  fewer  than  twenty  teeth  are  described  as 
+pinions  of  so  many  leaves. 
+In  an  ordinary  clock,  the  train  consists  of  a   “   
+great 
+wheel,”  which  comes  under  the  direct  influence  of  the 
+driving  force,  followed  by  a  “centre  pinion  and  wheel,” 
+calculated  to  make  one  revolution  per  hour.  In  some 
+instances  these  have  to  be  separated  by  an  intermediate 
+pinion  and  wheel  in  order  to  prolong  the  duration  of  the 
+driving  force.  The  centre  wheel  engages  with  the  “   third  ” 
+pinion  and  wheel,  which  in  turn  drives  the  “   escape  ” 
+pinion  and  wheel.  If  the  clock  has  to  indicate  seconds, 
+the  escape  pinion  is  arranged  to  rotate  once  in  a   minute 
+and  the  arbor  is  projected  through  the  dial  to  carry  a 
+seconds  hand. 
+The  “   motion  work  ”   is  an  auxiliary  system  of  gearing 
+to  enable  a   wheel  to  rotate  at  one-twelfth  or  sometimes 
+one-twenty-fourth  of  the  velocity  of  the  centre  pinion 
+57

@@ -1,0 +1,35 @@
+BALANCES  AND  BALANCE-SPRINGS  157 
+the  ice-box  and  gaining  in  heat  and  the  remedy  is  then  to 
+group  the  screws  away  from  the  cut  towards  the  fixed  end. 
+Conversely,  if  there  is  a   loss  in  heat  more  compensation 
+is  needed  and  the  grouping  must  be  towards  the  cut.  If 
+the  weight  is  concentrated  near  the  fixed  end  less  mass 
+follows  the  movement  of  the  rim  under  expansion  and 
+contraction,  and  less  variation  of  the  radius  of  gyration 
+ensues. 
+It  is  the  automatic  change  in  the  radius  of  gyration, 
+therefore,  which  provides  a  means  of  correcting  as  far  as 
+possible  the  variations  in  the  modulus  of  elasticity  of  the 
+spring,  as  well  as  the  very  small  error  due  to  variation  in 
+the  volume  of  the  balance. 
+The  appropriate  ratio  of  brass  and  steel  used  in  the 
+bimetallic  balance  needs  some  consideration.  Exhaustive 
+experiments  have  been  carried  out  by  scientists  to  arrive  at 
+the  most  desirable  combination  responding  to  all  conditions. 
+These  efforts  have  led  to  the  usual  practice  of  making  the 
+thicknesses  of  brass  and  steel  in  the  proportion  of  3  to  2, 
+an  important  feature  being  that  the  materials  shall  offer 
+equal  resistances  to  bending,  so  that  the  change  of  curvature 
+may  be  uniform.  If  this  is  not  carried  out  there  would 
+be  a   tendency  for  the  two  metals  to  assume  different 
+lengths  where  their  surfaces  are  united  and  then  maximum 
+sensitivity  would  not  be  attained. 
+This  may  be  more  apparent  if  viewed  from  another 
+standpoint.  The  neutral  axis  of  a   rectangular  bar  is  the 
+longitudinal  section  midway  between  the  two  edges,  which 
+remains  the  original  length  after  the  bar  has  been  bent  into 
+a   curve.  Under  such  conditions  the  outer  edge  of  the 
+curve  is  extended  beyond  the  length  when  it  was  straight, 
+whilst  the  inner  edge  is  reduced  by  a   similar  amount  and 
+the  strain  at  any  point  in  the  bar  is  proportional  to  its  dis- 
+tance from  the  neutral  axis.  Assuming  the  bimetallic  rim

@@ -1,0 +1,35 @@
+64  HOROLOGY 
+leaves  than  lo  and  epicycloidal  addenda,  the  outside 
+diameter  is : — 
+.  ,  j.  ^   ,  circular  pitch 
+pitch  diameter    
+  , 
+but  if  the  pinion  is  a   follower,  with  semi-circular  roundings, 
+the  outside  diameter  is  : — 
+.  1  j.  ^   ,  circular  pitch 
+pitch  diameter  -f-   g-J-  . 
+In  gearing  of  epicycloidal  construction,  it  follows  that 
+for  the  engagement  or  “   depth  ”   between  two  wheels  to  be 
+correct  the  intersection  of  the  respective  teeth  on  the  line 
+of  centres  must  take  place  also  on  the  pitch  circle. 
+Sometimes,  in  the  case  of  very  large  wheels,  such  as  those 
+used  in  turret  clocks,  the  curves  of  the  addenda,  instead  of 
+being  allowed  to  meet  in  a   point,  are  left  blunt.  The  tips 
+are  not  necessary,  as  the  second  tooth  has  taken  up  the  lead 
+much  before  the  first  has  reached  its  limit. 
+The  roots  of  wheels  and  pinions  are  most  frequently 
+parallel  to  the  circumference  with  sharp  corners,  though 
+often,  particularly  in  drivers,  rounded  bottoms  are  preferred 
+as  adding  strength  to  the  tooth. 
+Lantern  pinions,  the  leaves  of  which  are  formed  from 
+round  steel  pins  mounted  between  two  discs,  are  often  used 
+in  the  going  train  of  turret  clocks  and  also  in  inferior 
+foreign  domestic  clocks.  The  pitch  circle  passes  through 
+the  centres  of  the  pins,  which  have  a   diameter  of  rather 
+less  than  half  the  circular  pitch.  To  arrive  at  the  suitable 
+epicycloidal  curve  for  forming  the  wheel  addenda  in  this 
+case,  the  diameter  of  the  roller  should  be  equal  to  half  the 
+difference  of  the  pinion’s  pitch  diameter  and  the  diameter 
+of  a   pin. 
+Involute  Gearing.  Another  curve  used  in  the  forma- 
+tion of  wheel  teeth  is  the  involute.  This  is  the  curve

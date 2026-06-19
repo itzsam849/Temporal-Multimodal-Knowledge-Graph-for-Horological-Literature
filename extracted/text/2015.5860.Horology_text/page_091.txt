@@ -1,0 +1,36 @@
+HOROLOGY 
+72 
+clear.  It  should  be  remembered,  however,  that  although 
+the  general  principles  are  maintained  throughout  any 
+horological  mechanism,  whether  it  be  a   clock  or  a   watch, 
+yet  the  constructive  application  may  be  slightly  varied  in 
+ways  too  numerous  to  record,  and  therein  lies  the  skill  of 
+the  expert  to  recognise  and  accommodate  himself  to 
+peculiarities  rather  by  experience  than  by  direct  instruction. 
+It  is  of  the  utmost  importance,  therefore,  for  the  student 
+to  master  fully  the  fundamental  principles  of  the  subject, 
+after  which  he  can  be  sure  of  making  an  intelligent  survey 
+•of  any  mechanism  with  which  he  may  be  confronted. 
+Regulators.  Fig.  29  shows  the  front  and  side  elevation 
+of  a   regulator  movement.  In  modern  forms  of  construction, 
+the  whole  mechanism  is  carried  on  a  cast-iron  bracket.  A, 
+secured  to  the  back  of  the  case.  The  suspension  block  from 
+which  the  pendulum  hangs  is  incorporated  in  this  casting. 
+The  usual  motion  work  is  dispensed  with  as  a  means  of 
+reducing  friction  in  the  mechanism,  and  the  hour  hand 
+operates  on  a   separate  dial  circle  similar  to  the  seconds 
+circle.  The  three  long  pivots  to  carry  the  hands  are 
+shown  in  the  figure ;   seconds,  S,  on  the  escape  wheel 
+arbor ;   centre,  C ;   and  hour,  H,  respectively,  the  seconds 
+pivot  and  the  hour  pivot  being  equidistant  from  the 
+centre.  The  hour  wheel  which  is  mounted  on  the  arbor,  FT, 
+may  be  driven  directly  from  the  centre  pinion  or  from  the 
+great  wheel  but  it  may  also  be  driven  off  a   wheel  screwed 
+concentrically  to  the  back  of  the  great  wheel,  as  illustrated. 
+The  line  is  guided  over  a   loose  pulley,  P,  so  that  the  weight 
+may  fall  close  to  the  case  and  as  far  away  from  the  pendulum 
+as  possible.  This  is  done  because  in  falling  and  approaching 
+the  level  of  the  bob  the  weight  itself  becomes  sufficiently 
+•pendulous  to  be  influenced  by  the  motion  of  the  pendulum 
+if  too  near  and  the  performance  of  the  clock  would  be 
+affected.

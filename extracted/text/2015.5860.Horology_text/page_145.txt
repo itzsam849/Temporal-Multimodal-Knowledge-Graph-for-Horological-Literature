@@ -1,0 +1,36 @@
+HOROLOGY 
+118 
+R,  the  direct  current  through  the  motor  which  maintains 
+the  rotation  of  the  cam,  C,  is  short-circuited  through  the 
+resistance,  r.  As  the  pendulum  proceeds  still  farther  to  the 
+right,  the  cam,  C,  gradually  presents  its  shortest  radius  to 
+the  wheel,  W,  and  so  lowers  the  arm,  B,  until  its  extremity 
+reaches  the  stop,  T.  In  doing  this  the  arm,  B,  also  raises 
+the  impulse  arm.  A,  to  its  set  position,  breaking  contact  at 
+R   in  the  process.  When  the  pendulum  has  arrived  back  at 
+the  extreme  left,  the  cam,  C,  has  already  commenced  to 
+move  the  arm,  B,  away  to  the  right,  preceding  the 
+pendulum  and  leaving  the  arm.  A,  free  to  supply  impulse 
+to  the  pendulum  as  before.  Between  the  periods  of 
+contact  the  motor  is  kept  running  partly  by  kinetic  energy, 
+but  also  by  a   reduced  current  passing  through  the  resistance, 
+r,  which  serves  at  the  same  time  to  eliminate  sparking  at 
+the  contacts. 
+Although  the  motion  of  the  motor  is  not  perfectly 
+regular,  the  fluctuations  of  speed  are  very  small  and  do  not 
+prevent  sub-divisions  of  a   second  being  accurately  observed. 
+Whenever  the  necessity  for  measured  continuous  motion 
+arises,  as,  for  example,  in  the  rotation  of  drums  for  chart 
+recording  or  for  driving  astronomical  telescopes,  this 
+mechanism  may  be  utilised  to  advantage. 
+Before  passing  to  other  types  of  electrical  clocks  there 
+are  certain  features  of  contrast  in  connection  with  the 
+foregoing  systems  which  must  not  be  left  unnoticed,  notably 
+in  the  manner  in  which  the  respective  pendulums  receive 
+impulse.  Considering  the  systems  individually,  it  will  be 
+observed  that  the  “   Synchronome,”  “   Pulsynetic,”  “   Standard 
+Time  ”   and  “   Lowne  ”   all  employ  a   count  wheel  which  has 
+to  be  operated  by  the  pendulum,  and  impulse  is  given 
+intermittently,  generally  at  half-minute  intervals.  In  the 
+case  of  the  first  two,  the  pendulum  receives  impulse  near 
+the  line  of  centres,  where,  aided  by  gravity,  it  has  achieved

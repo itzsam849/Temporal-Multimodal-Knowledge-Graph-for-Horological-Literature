@@ -1,0 +1,24 @@
+ELECTRICAL  CLOCKS 
+which  is  normally  held  by  means  of  the  spring,  S,  in  a 
+space  between  two  teeth  of  the  wheel,  When  the 
+electro-magnet,  M,  is  energised  and  the  armature  attracted, 
+the  pallet  crosses  over  to  the  other  wheel  and  advances  it 
+half  a  tooth.  In  returning,  after  the  circuit  is  broken, 
+under  the  influence  of  the  spring,  S,  the  pallet,  P,  enters 
+and  advances  the  succeeding  tooth  of  the  wheel,  fVi,  which 
+has  already  moved  forward  with  the  wheel  W^.  In  this 
+Fig.  55. — Diagrammatic  representation  of  the  "   Prmceps  **  secondary. 
+way,  one  complete  tooth  of  the  wheel  Wi  is  advanced  with 
+every  signal  from  the  primary. 
+In  connection  with  multiple  secondary  working  it  may 
+be  of  interest  to  refer  here  to  a   relay  device  introduced  into 
+the  “   Princeps  ”   system.  As  explained  on  p.  115,  an 
+important  feature  of  the  “   Princeps  ”   
+primary  is  the  polarised 
+electro-magnet  switch  mechanism  known  as  the  “   reverser.” 
+This  reverser  is  again  used  in  conjunction  with  a   relay,  the 
+object  of  the  latter  being  to  keep  the  current  supply  to 
+the  primary  distinct  from  that  required  for  the  secondaries. 
+In  this  case,  there  is  a   dial  mechanism,  similar  to  that 
+described  above,  which  is  wired  direct  to  the  primary,  but 
+K

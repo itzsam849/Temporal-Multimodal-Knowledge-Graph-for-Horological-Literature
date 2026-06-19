@@ -1,0 +1,18 @@
+TIME  MEASUREMENT 
+to  or  subtracted  from  the  polar  distance,  according  to 
+whether  the  declination  is  on»  the  same  side  or  the 
+opposite  side  of  the  celestial  equator. 
+Refraction.  Right  Ascension  and  Declination  are, 
+therefore,  the  two  principal  requirements  for  finding  a 
+star  in  the  telescope.  Refraction  is,  however,  another 
+important  correction  which  has  to  be  applied  in  making 
+Zenith 
+accurate  observations,  apart  from  errors  in  the  instrument 
+itself,  but  these  are  eliminated  by  the  experience  of  the 
+user  who  makes  a  point  of  discovering  and  allowing  for 
+defects. 
+Refraction  is  due  to  the  earth’s  atmosphere  and  has  the 
+effect  of  distorting  a   ray  of  light  from  a   celestial  object, 
+raising  it  slightly  towards  the  zenith.  The  error  is  greatest 
+at  the  horizon,  where  the  amount  averages  about  34', 
+vanishing  completely  when  observation  is  towards  the

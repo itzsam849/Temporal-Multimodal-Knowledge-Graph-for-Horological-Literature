@@ -1,0 +1,26 @@
+MAINSPRINGS,  FUSEES,  GOING  BARRELS  193 
+Expressed  as  a   formula  ; — 
+where  G   =   number  of  teeth  in  the  great  wheel, 
+c  =   number  of  leaves  in  the  centre  pinion,  and 
+5r  =   number  of  turns  of  fusee. 
+Thus, 
+75-^  =30. 
+10 
+This  is  quite  a   customary  combination.  If,  however,  a 
+wheel  of  72  is  used  with  a   pinion  of  12,  the  equation 
+becomes  : — 
+The  Adjusting  Rod.  In  practice,  the  evenness  of  the 
+“   
+pull  of  the  fusee  ”   may  be  tested  by  means  of  an  “   adjusting 
+rod.”  This  is  a   steel  rod  with  brass  jaws  at  one  end  to 
+clamp  it  to  the  fusee  arbor  and  adjustable  sliding  weights 
+at  intervals  along  the  rod.  The  plates,  with  the  fusee  and 
+barrel  in  position,  are  held  so  that  the  rod  when  attached 
+to  the  fusee  arbor  can  move  in  a   vertical  plane.  The 
+mainspring  is  set  up  and  the  chain  partly  wound  on  to  the 
+fusee  by  means  of  the  adjusting  rod.  The  weights  on  the 
+rod  are  then  shifted  about  until  the  pull  in  unwinding  is 
+sufficient  to  turn  the  rod  gently  :  in  other  words,  when  the 
+turning  moment  of  the  rod  balances  the  turning  moment  of 
+the  fusee.  The  next  operation  is  to  wind  the  chain  com- 
+pletely on  to  the  fusee^  and  during  the  process  of  unwinding

@@ -1,0 +1,35 @@
+i82  horology 
+roller  be  altered,  and  the  balance  arc  be  reduced  below  33°, 
+this  device  becomes  unsafe,  and  another  system,  known  as 
+the  double  roller,  has  to  be  substituted.  This  is  shown  in 
+Fig.  78,  where  it  will  be'observed  that  a   second  roller  is 
+introduced  below  the  impulse  roller  carrying  the  ruby-pin. 
+The  size  of  this  second  roller  which  contains  the  crescent 
+is  arbitrary,  but  it  may  be  about  half  that  of  the  impulse 
+roller.  Instead  of  a   guard-pin,  the  lever  carries  a  pro- 
+jection, F,  called  the  guard-finger,  which  performs  the 
+function  of  the  guard-pin  of  the  single-roller  escapement 
+upon  the  second  roller.  In  the  double-roller  escapement, 
+the  guard-finger  remains  in  the  crescent  longer  than  the 
+ruby-pin  in  the  notch,  so  that  it  becomes  important  to 
+ensure  that  the  horns  of  the  lever,  the  inner  curvature  of 
+which  is  concentric  with  the  balance  centre,  are  long  enough 
+to  permit  safe  action  of  the  ruby-pin  in  the  notch. 
+Returning  to  Fig.  77,  which  may  be  regarded  as  illustrating 
+the  typical  proportions  for  a   single-roller  English  or  ratchet- 
+toothed escapement,  it  will  be  observed  that  the  different 
+components  are  shown  relatively  in  an  artificial  position 
+whilst  in  motion.  The  figure  is  constructed  on  the  line  of 
+centres  with  regard  to  the  lever  and  roller,  and  the  radii 
+of  these  two,  as  previously  mentioned,  are  in  the  ratio  of 
+3:1.  This  combination  gives  a  balance  arc,  COD,  of 
+36°  and  a   lever  arc  of  11°,  the  effective  point  of  intersection 
+being  the  centre  section  of  the  ruby-pin  through  point  C. 
+In  the  case  of  the  double  roller  shown  in  Fig.  78,  the 
+balance  arc,  COD,  is  only  26°  and  the  lever  arc  10°,  so 
+that  the  balance  is  thus  given  more  free  run. 
+The  escape  wheel  has  fifteen  teeth,  and  these  are  undercut 
+24°  to  give  .clearance  for  draw.  The  width  of  a  tooth 
+occupies  12°,  whilst  is  allowed  for  the  top.  The  pallets 
+cover  2J  teeth,  which  represents  an  angle  of  60°  and  forms 
+the  centre  section  of  the  acting  surfaces  of  the  impulse

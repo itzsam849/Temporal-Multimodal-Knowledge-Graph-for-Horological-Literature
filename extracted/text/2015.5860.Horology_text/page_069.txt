@@ -1,0 +1,36 @@
+50 
+HOROLOGY 
+escapements  referred  to  in  the  table  are  otcasionally  met 
+with  in  clocks  constructed  for  use  with  half-seconds  pendu- 
+lums. In  most  respects  they  resemble  the  perfectly  dead- 
+beat, but  with  this  difference,  that  the  locking  faces,  instead 
+of  being  arcs  described  from  the  pallet  centres,  are  set 
+back  in  either  a   curved  or  straight  surface  by  about  3°  from 
+the  locking  corner.  The  fronts  of  the  wheel  teeth  too  are 
+generally  radial,  though  they  are  often  set  forward  slightly 
+in  the  case  of  small  escapements,  thereby  increasing  the 
+durability  and  improving  the  action. 
+As  previously  stated,  the  important  feature  of  the  recoil 
+escapement  is  that  any  variation  of  impulse  due  to  deficiencies 
+in  the  train,  with  a   consequent  fluctuating  effect  on  the 
+arcs  described  by  the  pendulum,  is  accompanied  by  a 
+corresponding  variation  of  resistance  at  the  escape  wheel 
+teeth.  The  half  dead-beat  escapement,  therefore,  possesses 
+to  some  extent  this  advantage  in  being  constructed  with  a 
+partial  recoil,  thereby  tending  to  alleviate  the  effect  of  any 
+mechanical  faults  in  the  train.  At  the  same  time,  with  a 
+smaller  angle  of  impulse,  the  pendulum  is  enabled  to  main- 
+tain its  performance  within  narrower  limits  and  so  reduce 
+the  trouble  arising  from  circular  error. 
+The  Pin-pallet  Escapement.  The  pin-pallet  escape- 
+ment may  be  either  dead-beat  or  recoil,  according  to  the 
+cut  of  the  wheel  teeth.  This  escapement,  invented  by 
+Achille  Brocot  (1817-1878),  of  Paris,  is  not  suitable  for 
+use  in  high-class  clocks,  yet  it  is  capable  of  giving  very 
+good  results  in  the  French  and  American  marble  clocks 
+where  it  is  usually  found  and  frequently  operating  visibly 
+in  front  of  the  dial. 
+The  proportions  met  with  vary  considerably,  but,  having 
+in  view  the  ornamental  appearance  of  the  arms,  it  was 
+usual  to  make  the  pallets  embrace  either  qf  or  lo^  teeth. 
+The  acting  faces  of  the  pallets  are  sem,icircular,  being

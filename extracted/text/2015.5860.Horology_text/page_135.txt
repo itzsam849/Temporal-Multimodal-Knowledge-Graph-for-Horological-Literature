@@ -1,0 +1,35 @@
+io8  HOROLOGY 
+PRIMARIES  OR  TIME  TRANSMITTERS 
+The  primary  group  includes  the  mechanisms  which 
+actually  measure  periods  of  time,  not  necessarily  recording, 
+whilst  those  of  the  secondary  group  are  mechanisms  electric- 
+ally synchronised  periodically  at  short  or  long  intervals 
+by  the  primary,  that  is  to  say,  they  are  simply  governed 
+by  the  behaviour  of  the  primary ;   what  the  one  dictates 
+the  other  records. 
+Again  those  of  the  primary  group  may  be  either  :  (i) 
+a   clock  which  is  electrically  wound  at  regular  intervals ;   
+(2)  a 
+mechanism  in  which  the  pendulum  receives  impulse  by 
+electro-magnetic  means ;   or  (3)  a   super-mechanical  clock, 
+such  as  a   regulator,  provided  with  an  attachment  for 
+distributing  signals  or  closing  a   circuit  at  specific  intervals 
+by  means  of  electrical  contacts. 
+The  greatest  possible  accuracy  of  timekeeping  is,  of 
+course,  expected  of  these  machines,  especially  if,  for  the 
+control  or  synchronisation  of  a   system  of  clocks,  they  are 
+employed  as  standard  “   Master  ”   timepieces. 
+Electricedly-wound  Primaries.  Of  the  three  cate- 
+gories just  mentioned,  the  first  has  probably  been  developed 
+to  greater  advantage  than  the  other  two,  chiefly  on  account 
+of  the  fact  that  by  such  means  it  is  possible  to  ensure  a 
+maximum  amount  of  freedom  to  the  pendulum.  The  most 
+usual  way  of  applying  this  principle  is  to  reset  a   weighted 
+arm  or  rewind  a   flat  spring  by  means  of  the  attraction, 
+at  a   given  moment,  of  an  armature  to  an  electro-magnet. 
+Rewinding  a   weight  or  spring  by  automatically  running  an 
+electric  motor  is,  however,  another  method  which  may  be 
+adopted. 
+The  idea  of  providing  impulse  for  the  pendulum  by 
+releasing  a   gravity  lever  was  patented  as  far  back  as  1849 
+by  Charles  Shepherd,  and  it  is  interesting  to  record  that

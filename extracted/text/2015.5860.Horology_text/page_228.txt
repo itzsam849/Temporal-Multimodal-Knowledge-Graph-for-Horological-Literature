@@ -1,0 +1,34 @@
+HOROLOGY 
+winding  in  the  barrel  give  respectively  forces  of  ’]x,  8^,  gx 
+and  lox  grammes.  If,  therefore,  the  force  at  the  fusee 
+edge  has  to  be  maintained  constant,  then  the  moment  of  that 
+force ;   that  is  the  force  exerted  by  the  spring  multiplied 
+by  the  radius  of  the  fusee,  or  strictly  speaking,  the  distance 
+of  the  edge  from  the  axis  of  rotation,  has  to  be  the  same 
+at  all  stages  of  unwinding. 
+The  requisite  curvature  for  the  fusee  can  be  plotted 
+graphically  against  the  turns  of  winding  and  the  varying 
+radii,  as  shown  in  Fig.  8i.  Taking  the  case  already  given, 
+the  maximum  force  exerted  by  the  spring  when  fully 
+wound  is  io;v  grammes  and  the  moment  at  the  fusee  edge 
+is  IO.J;  X   fi  (fi  being  the  distance  from  the  axis  of  rotation). 
+On  completion  of  one  turn  of.  unwinding,  the  force  exerted 
+is  reduced  to  gx  grammes  and  the  moment  is  gx  X   r^,  but 
+the  moments  must  be  equal  throughout  the  whole  operation 
+of  unwinding,  so  that : — 
+gxr^  =   loxfi 
+whence  r«  =   — r, 
+9 
+=   l-inrj  (approx.). 
+Similarly,  at  the  end  of  the  2nd,  3rd  and  4th  turns  the 
+respective  radii  are  found  to  be  1-25,  1-428  and  1-666 
+times  fi. 
+The  steepness  of  the  curve  depends  upon  the  space 
+available  for  the  fusee  between  the  frames.  Thus  the 
+curve  of  a   watch  fusee  is  more  pronounced  than  that  of  a 
+clock  fusee  of  16  turns  where  the  barrel  makes  8  turns. 
+The  number  of  turns  made  by  the  fusee  depends  on 
+the  design  of  the  train.  A   watch  is  arranged  to  go  for 
+30  hours,  so  that,  if  the  fusee  is  to  make  4  turns  as  well  as 
+the.  barrel,  the  great  wheel  must  have  75  teeth  and  the 
+centre  pinion  10  leaves.

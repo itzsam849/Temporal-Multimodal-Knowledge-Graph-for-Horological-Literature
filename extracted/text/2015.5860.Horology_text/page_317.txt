@@ -1,0 +1,124 @@
+INDEX 
+Lamp  docks,  21 
+Lancashire  watch  movements,  135 
+Lange,  171 
+Lantern  pinions,  64 
+Latitude,  7;  co-latitude,  14,  18 
+Leber,  Friedrich  Otto  Edler  von,  82 
+Leber,  Maximilian  von,  82 
+Lepaute,  J.  a. f  52 
+L6pine  mainsprings  [see  Mainsprings, 
+watch). 
+Le  Roy,  Julien,  23,  221,  22*5 
+Le  Roy,  Pierre,  23,  244 
+Lever  escapements,  178 
+club-tooth,  184 
+double  roller,  182 
+pin  pallet,  187 
+ratchet-tooth,  1 79  • 
+single  roller,  180,  185 
+Lever  mainsprings  [see  Mainsprings, 
+watch) . 
+Lifting-piece,  clocks,  87,  90,  92,  96, 
+99,  Ib2 
+quarter  (repeater),  99 
+Lightfoot,  Peter,  of  Glastonbury, 
+22 
+Limit  of  elasticity,  149 
+Lines,  weight,  67 
+Locking  lever  (clock  striking),  89 
+Locking  plate  (clock  striking) ,  89,  92, 
+102,  104;  (watch),  220 
+Locking  plate  striking  [see  Striking 
+mechanisms) . 
+Locking  spring  (keyless),  205 
+Long-case  clocks,  74 
+calendars,  102 
+chiming,  99 
+striking,  87,  92 
+Longitude,  7 ;   time  value  for,  8 
+Lossier,  L.,  167,  171,  254 
+“   Lowne  ”   primary,  109,  113,  118 
+Lunar  phases,  in  clocks,  103 
+**  TV^AGNETA  primary,  125 
+iVl  Mainsprings,  clock,  79 
+watch,  190 
+hooking-in,  195 
+rigid  attachment,  196 
+yielding  attachment,  196 
+Maintaining  works,  clock,  70,  81 
+Marchant,  Samuel,  220 
+Marfels,  Carl,  82 
+Mass,  40,  148 
+McCabe,  176 
+Mean  solar  time,  4 ;   noon,  8 
+Mechanical  primaries,  125 
+Mela,  Pomponius,  133 
+Mercer,  T.  and  F.,  255,  256 
+Mercurial  pendulums,  28 
+Meridian,  of  Greenwich,  7 
+of  longitude,  7 
+prime,  7 
+terrestrial,  7 
+time  value  of,  8 
+Middle-temperature  error : 
+auxiliary  compensation  for,  250 
+explained,  159,  162 
+Minute  recording  chronographs,  211 
+Minute  repeaters,  227,  233 
+Minute  snail  [see  Snail). 
+Modulus  of  elasticity,  149 
+Moment  of  bending  and  turning, 
+•  150 
+forces,  69 
+inertia,  147 
+'  Motion  works,  calculations,  59 
+clock,  57 
+watch,  139 
+Motor-wound  clocks,  117 
+“   Moulin-Favre-Bulle  "   clock,  124 
+Movements,  calibres  of : 
+ • 
+chronometer,  246 
+watch,  sizes,  135;  designs,  140 
+Mudge  Thomas,  23,  135,  175,  244 
+NARDIN,  ULYSSE,  253 
+National  Physical  Laboratory 
+(Kew  Observatory),  255 
+Nautical  Almanac,  The,  9,  13 
+Negative-set  keyless  mechanism  : 
+American,  206 
+Continental,  209 
+Neutral  axis,  157 
+Newton,  Laws  of  Motion,  147 
+Nickel-steel  alloy  balance-spring,  255 
+Nickel-steel  and  brass  balances,^  162, 
+253 
+Nickel-steel  pendulums,  29,  33 
+Niirnberg,  133 
+“   Niirnberg  Eggs,”  133 
+OSCILLATION,  centre  of  (pendu- 
+lums), 26,  39 
+Otto,  Mr.  Heinrich,  172,  231,  233 
+PAILLARD,  C.  A.,  164 
+Palais  de  Justice,  Paris,  clock,  23 
+Pallet-path  circles  [see  Lever  escape- 
+ments), 183 
+Parallels  of  latitude,  7,  8 
+Paris  Exhibition,  1878  and  1900,  82 
+Passing  hollow  [see  Lever  escape- 
+ments), 180 
+Passing  spring  [see  Chronometer 
+escapement),  248 
+Pendant,  tapped  (keyless),  207 
+Pendulums  : 
+“   Bartrum,”  34 
+brass  and  steel  (”  Gridiron  ”) 
+compensation,  29 
+calculation  for  finding  length,  42 
+circular  error  in,  27,  50 
+compensated,  28 
+compound,  26 
+defined,  26 
+free,  30 
+“   Gridiron,”  29

@@ -1,0 +1,34 @@
+38  HOROLOGY 
+lever  of  the  free-pendulum  (Fig.  15),  after  giving  impulse, 
+makes  a   contact  which  closes  the  circuit  of  M.  The 
+armature,  A,  is  thus  attracted  momentarily  into  the  path 
+of  the  spring  lever,  i,  and  dependent  upon  the  position  of 
+the  pendulum  the  spring  lever,  Z,  either  hits  or  misses  the 
+armature  in  passing  the  middle  position.  If  engagement 
+takes  place,  the  spring  lever  acts  as 
+an  aid  to  gravity  and  accelerates 
+slightly  the  vibration,  but  if  the 
+swing  has  already  advanced  beyond 
+the  middle  position  before  the  signal 
+has  been  given  by  the  free  pendu- 
+lum, then  the  armature  will  not 
+engage  with  the  spring  lever  and 
+no  assistance  is  given  to  the  slave 
+pendulum. 
+At  Edinburgh  Observatory,  and 
+later  at  Greenwich  Observatory, 
+clocks  on  this  principle  have  given 
+amazing  results,  maintaining  a 
+steady  rate  over  long  periods  and 
+ria.  io.-i.xagram  snowing  raising  to  a   Very  marked  degree  the 
+in*  tSe*°*^Shortt'"**syn  accuracy  with  which  time  measure- 
+chronising  device  between  ment  can  be  performed.  It  should. 
+Master  and  Slave.  - 
+ i  i  *1  • 
+however,  be  remembered  that  in 
+order  to  ensure  goo^  performance  all  clocks  used  in 
+astronomical  work  receive  continuous  attention  and 
+nursing. 
+Theory  and  Formulas  of  Pendulums.  The  usual 
+method  for  mathematically  determining  the  length  of  a 
+pendulum  is  based  on  the  formula  ; —

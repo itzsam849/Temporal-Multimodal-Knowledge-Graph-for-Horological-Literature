@@ -1,0 +1,50 @@
+240 
+HOROLOGY 
+In  the  former  case  the  carriage  pinion,  k,  is  the  same  as  t, 
+so  that  : — 
+iV  =   — 
+k’ 
+but,  in  the  second  case  : — * 
+If,  as  in  most  instances, 
+then 
+or 
+iV- 
+t 
+N   ^ 
+K   = 
+Ck 
+tK^ 
+8, 
+8^ 
+U 
+iV* 
+Example.  To  illustrate  the  application  of  the  preceding  formulae,  it  is 
+interesting  to  consider  the  possibility  of  constructing  a   karrusel  with  an 
+18,000  train  and  a   carriage  making  i  turn  per  hour,  rotating,  say,  in  the 
+opposite  direction  to  F.  The  sign  is  -f-  and  iV  =   i. 
+Then  60F  -j-  T   =   6ooe 
+and  61 T   =   600^ 
+F   
+_   
+600 
+It  is  immediately  apparent  that  such  a   solution  is  impracticable.  61  will 
+not  split  into  factors,  and  it  cannot  be  the  number  for  an  escape  pinion.  If 
+the  carriage  turned  in  the  same  direction  as  F   the  escape  pinion  would  be  59, 
+which  is  just  as  bad. 
+The  obvious  number  for  the  escape  pinion  would  be  either  7  or  8,  so  that 
+taking  the  first  instance  and  assuming  still  that  N   =   i  with  a   rotation  in  the 
+same  direction  as  T,  then 
+600  X   7 
+____ 
+71*18. 
+But  supposing  the  carriage  makes  2   rotations  in  the  hour,  then  iV  =   2,  and 
+F   = 
+600  X   7 
+(60  —   2) 
+=   
+72'4- 
+It  follows,  of  course,  that  neither  of  these  results  is  the  slightest  use,  as  the 
+fourth  wheel  must  have  an  equal  number  of  teeth  and  the  carriage,  therefore, 
+cannot  be  arranged  to  rotate  once  in  either  an  hour  or  half-an-hour,  whilst 
+an  escape  pinion  of  7  
+is  used.  But  if  72,  which  comes  between  these  two

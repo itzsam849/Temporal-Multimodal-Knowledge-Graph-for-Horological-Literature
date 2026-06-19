@@ -1,0 +1,34 @@
+158  HOROLOGY 
+of  a  balance  to  consist  of  brass  and  steel  of  different  thick- 
+nesses, then  the  neutral  axes  of  the  two  metals  are  separated 
+by  a   distance  equal  to  half  the  totkl  thickness  of  the  rim. 
+If  under  the  influence  of  varying  temperature  the  change 
+of  curvature  can  be  such  that  the  relative  position  of  the 
+respective  neutral  axes  in  taking  up  the  new  dimensions 
+is  not  altered  then  the  individual  curvature  of  the  two 
+metals  will  correspond  and  the  greatest  sensitivity  will 
+result.  With  the  brass  outside  the  steel,  the  process  of 
+bending  has  an  impelling  effect  upon  the  expansion  of  the 
+outer  edge  of  the  steel  where  the  two  metals  are  united 
+and  a   correspondingly  restraining  effect  upon  the  expansion 
+of  the  inner  edge  of  the  brass,  so  that  these  two  edges  will 
+remain  equal  in  length.  This  condition  can  only  be  brought 
+about  by  the  two  metals  offering  equal  resistances  to  bend- 
+ing. If  there  is  a  preponderant  proportion  of  one  metal 
+over  the  other,  as  for  instance  brass  much  thicker  than  steel, 
+the  change  of  curvature  would  be  extremely  small  because 
+there  is  no  inherent  desire  for  the  metals  to  expand  or 
+contract  otherwise  than  in  a   straight  line.  The  thick  brass 
+would  override  the  weak  inclination  of  the  thin  steel  and 
+the  balance  would  not  be  at  all  sensitive. 
+Much  of  the  scientific  research  on  this  subject  was 
+carried  out  by  Yvon  Villarceau  who  wrote  a  treatise  on 
+the  subject,  entitled :  Recherches  sur  le  mouvement  et  la 
+compensation  des  chronometres  (1862).  He  claimed  that 
+the  brass  and  steel  should  be  in  the  ratio  of  17  to  12  and 
+that  if  the  bending  moments  are  to  be  equal,  the  : — 
+Thickness  of  brass  _   s/E  oi  steel 
+Thickness  of  steel  »JE  of  brass’ 
+The  actual  movement  of  the  rim  depends  upon  its 
+expansion  and  contraction  so  that  in  effect  a   relationship 
+is  then  being  created  between  the  modulus  of  elasticity

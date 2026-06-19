@@ -1,0 +1,35 @@
+BALANCES  AND  BALANCE-SPRINGS  147 
+property.  When  the  temperature  rises,  the  balance-spring 
+becomes  less  energetic  and  cannot  do  its  work  so  briskly, 
+but,  conversely,  in  a  low  temperature  its  performance  is 
+more  vigorous.  This  fact  should  be  carefully  noted,  as  it 
+is  a  far  greater  cause  of  error  in  time-keeping  than  any  other 
+factor.  Error  due  to  the  increase  or  decrease  in  the  dimen- 
+sions of  both  balance  and  balance-spring  through  change  of 
+temperature  has  only  a   small  effect  on  time-keeping. 
+The  time  of  vibration  of  a   balance  is  governed  by  the 
+moment  of  inertia  of  the  balance  and  by  the  bending 
+moment  of  the  balance-spring,  and  these  two  features  must 
+be  carefully  investigated  both  individually  and  collectively 
+in  order  to  understand,  first,  the  actual  effect  varying 
+temperature  has  upon  the  time  of  vibration  and,  secondly, 
+the  remedy  of  compensation. 
+The  motion  of  a   balance  is  “   harmonic,”  even  more 
+truly  so  than  that  of  a  pendulum,  but  whereas,  in  the  case 
+of  the  pendulum,  gravity  is  an  important  component 
+factor,  it  plays  no  part  whatever  in  controlling  the  vibration 
+of  the  balance. 
+The  property  in  matter  which  opposes  commencement 
+or  variation  of  motion  is  called  “   inertia  ”   and  it  is  pro- 
+portional to  the  mass  of  the  body.  It  is  embodied  in 
+Newton’s  First  Law  of  Motion,  which  says  that  “   Every 
+body  remains  in  its  state  of  rest  or  of  uniform  motion  in  a 
+straight  line  except  in  so  far  as  it  may  be  compelled  by 
+forces  to  change  that  state.” 
+The  freedom  with  which  a  balance  vibrates  depends 
+considerably  upon  its  inertia.  A   very  heavy  one  would 
+offer  greater  resistance  to  motion  and  require  greater  force 
+to  start  it  in  motion  than  a   lighter  one  and,  once  started, 
+there  would  be  a   correspondingly  big  force  needed  to 
+stop  it,  assuming  that  the  acceleration  is  the  same  in  both 
+cases.

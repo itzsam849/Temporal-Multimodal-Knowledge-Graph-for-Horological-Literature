@@ -1,0 +1,29 @@
+CHAPTER  XIX 
+EPICYCLIC  TRAINS 
+Tourbillons.  In  an  endeavour  to  solve  the  problem  of 
+position  errors,  Br^guet,  in  1795,  conceived  the  idea  of 
+planting  the  escapement  in  a   revolving  cage  or  carriage. 
+This  carriage  was  mounted  on  the  fourth  pinion  and  driven 
+by  the  third  wheel.  The  fourth  wheel  was  a   fixture,  being 
+screwed  to  the  plate  concentrically  with  the  carriage,  leaving 
+a   hollow  centre  to  allow  a   passage  for  the  fourth  pinion 
+which  carried  the  seconds  pivot.  The  escape  wheel  was 
+planted  eccentrically  in  the  carriage  and  the  pinion  was 
+pivoted  into  a   pottence  in  order  to  engage  with  the  fixed 
+fourth  wheel.  Thus,  as  the  carriage  was  revolved  by  the 
+third  wheel,  the  escape  pinion  was  propelled  by  the  fourth 
+wheel. 
+These  mechanisms,  which  Br^uet  named  “   Tour- 
+billons,” involved  extremely  delicate  and  troublesome 
+construction  and  were  not  numerous  in  his  day,  but  they 
+have  until  recent  years  always  found  a   place  among  the 
+higher  grades  of  precision  watches  submitted  for  competitive 
+trials. 
+Karrusels.  In  1894  Bonniksen  introduced  a   more 
+robust  form  of  revolving  escapement,  shown  in  Fig.  100, 
+which  he  designated  the  “   Karrusel  ”   (derived  from  the 
+Italian  carosello,  meaning  “   roundabout  ”).  The  carriage 
+was  not  pivoted  as  in  the  tourbillon,  but  had  a   large 
+hollow  brass  stem  with  which  to  revolve  on  a   bearing 
+in  the  bottom  plate.  Below  the  hollow  stem,  allowing 
+235

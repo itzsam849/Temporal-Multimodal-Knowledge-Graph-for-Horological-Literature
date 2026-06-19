@@ -1,0 +1,36 @@
+SUPPLEMENT 
+284 
+a   cutter  suitable  for  35  to  54  teeth  would  only  give  approxi- 
+mate accuracy  of  form  at  the  lowest  number  of. the  range — 
+namely,  35  teeth. 
+•  As  mentioned  formerly,  strength  of  teeth  is  an  advan- 
+tageous feature  of  involute  gearing  and,  moreover,  the 
+depths  do  not  require  no  be  pitched  with  the  degree  of 
+accuracy  demanded  in  the  case  of  epicycloidal  teeth.  Hence 
+they  are  far  more  suitable  for  manipulation  by  unskilled 
+labour  in  the  assembling  of  mass-production  clocks  and  similar 
+mechanisms.  They  possess  the  further  advantage  of  running 
+equally  well  as  drivers  or  followers,  which  is  not  general 
+with  epicycloidal  gearing.  Wheels  with  involute  teeth  of 
+coarse  pitch  can  also  be  produced  in  press  tools,  and  the 
+process  is  suitable  for  very  cheap  clocks,  such  as  alarms. 
+The  punches  and  dies  required  can  be  made  robust  enough 
+and  without  much  difficulty,  owing  to  the  sloping  flanks 
+of  the  teeth,  which  again  cannot  be  done  in  the  case  of 
+epicycloidal  teeth,  with  points  and  radial  flanks.  This 
+method  is  sometimes  adopted  for  better  work  when  the 
+pressed  teeth  are  then  rectified  afterwards  with  a   cutter. 
+The  great  importance  of  accuracy  of  profile  both  in 
+tooth  and  cutter  has  made  the  process  of  verification  an 
+almost  vital  necessity  in  factories,  particularly  for  the  purpose 
+of  constructing  a   correct  “   master  tool  ”   which  is  used  for 
+finishing  the  curved  sides  of  cutters.  This  is  effected  by 
+means  of  an  optical  lantern  through  which  an  enlarged 
+image  of  the  profile  of  the  teeth  or  cutter,  as  the  case  may  be, 
+is  projected  upon  a   screen.  By  varying  the  distance  of  the 
+screen,  the  image  is  made  to  register  over  a   scale  drawing 
+of  the  correct  geometrical  curve.  Corrections  may  then  be 
+made  to  the  form  of  the  cutter,  making  it  correspond  very 
+closely  to  the  theoretical  curvature,  which  is  particularly 
+valuable  where  fine  pitches  are  concerned.  These  advantages 
+will  be  readily  appreciated  from  what  has  already  been  said

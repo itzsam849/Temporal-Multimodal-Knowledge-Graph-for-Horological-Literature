@@ -1,0 +1,35 @@
+BALANCES  AND  BALANCE-SPRINGS  155 
+and  aids  compensation  by  producing  a   contrary  effect  to 
+the  change  of  modulus.  Whilst  a   decreasing  modulus, 
+following  a   rising  temperature,  causes  the  spring  to  become 
+weaker,  the  simultaneously  increasing  thickness  actually 
+tends  to  strengthen  it. 
+Fig.  67  shows  the  form  of  plain  balance  in  vogue  for 
+many  years,  even  in  expensively  constructed  watches. 
+To-day,  however,  a   large  percentage  of  watches  are  fitted 
+with  what  appears  to  be  a   compensation  balance  as  shown 
+in  Fig.  68,  namely,  a  bimetallic  rim  provided  with  screws, 
+but  uncut  or  partially  cut,  which  behaves  in  precisely  the 
+same  way  as  a   plain  balance.  The  only  virtue  which  may 
+be  claimed  for  this  form,  apart  from  cheapness,  is  that  under 
+certain  circumstances  the  watch  may  be  brought  to  time 
+by  altering  the  weight  of  the  balance  by  means  of  the 
+screws  and  timing  washers. 
+Compensation  Balances.  It  has  been  shown  that, 
+through  change  of  temperature,  varying  modulus  is  the 
+chief  cause  of  error  in  time-keeping.  The  order  of  the 
+error  in  the  time  of  a   steel  spring  and  plain  balance  under 
+the  influence  of  rising  temperature  is  a   loss  of  about  ll 
+seconds  per  day  per  degree  Centigrade.  With  an  increase 
+of  temperature  the  modulus  decreases  and  the  spring 
+weakens,  the  time  of  vibration  increases  and  the  watch 
+loses,  so  that,  to  counteract  this,  the  balance  must  contract 
+or  decrease  in  size.  The  compensation  balance  is  designed 
+to  perform  this  function  automatically. 
+Fig.  69  shows  a   customary  form  of  such  a  balance  for 
+watches.  It  consists  of  a  bimetallic  rim,  the  inner  lamina  and 
+crossbar  being  steel  and  the  outer  lamina  brass.  The  rim  is 
+cut  through  obliquelyand  at  positionsdiametrically  opposite, 
+near  the  crossbar.  At  uniform  intervals  round  the  cir- 
+cumference it  is  drilled  and  tapped  to  take  screws  with  large 
+heads  which  act  as  weights  and  can  be  distributed  in  the  rim

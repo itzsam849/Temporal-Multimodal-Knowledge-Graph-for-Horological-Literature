@@ -1,0 +1,35 @@
+BALANCES  AND  BALANCE-SPRINGS  171 
+produces  a   loss.  This  loss  is  greatest  when  the  arc  of  vibra- 
+tion is  least,  so  that  a   very  distinct  difference  is  apparent 
+between  the  long  and  short  arcs  under  these  conditions. 
+Careful  adjustment  of  the  pi^g  is,  however,  necessary  to 
+counteract  any  centrifugal  tendency  in  the  balance.  The 
+acting  diameter  of  the  balance  is  increased  in  the  long 
+arcs  through  centrifugal  force,  particularly  if  the  screws  are 
+accumulated  near  the  cut  and  much  depends  upon  the 
+attainment  of  a   rhythmical  performance  of  the  spring 
+between  the  pins  to  neutralise  the  continuously  changing 
+conditions  arising  from  the  motion  of  the  balance. 
+Inner  Terminals.  Returning  again  to  the  subject  of 
+the  inner  coils,  there  is  a   method  of  eliminating  the  exist- 
+ence of  the  eccentric  centre  of  gravity  with  its  consequent 
+effect  upon  the  timing  in  the  vertical  position.  Breguet 
+endeavoured  to  overcome  this  difficulty  by  planting  the 
+entire  escapement  in  a   revolving  carriage,  which  was  a   most 
+delicate  and  costly  apparatus.  Bonniksen,  Taylor,  Lange, 
+and  others  improved  on  this  with  a   more  substantial  and 
+slower-moving  device,  but  all  had  the  disadvantage  of 
+cramping  the  escapement  to  undesirable  proportions  and 
+trouble  often  arose  through  oil  finding  its  way  on  to 
+the  carriage,  whose  bearings  were  brass  upon  brass  (cf. 
+Chapter  XIX). 
+It  is  nevertheless  possible  to  overcome  almost  all  position 
+difficulties  and  yet  use  a   properly  proportioned  fixed 
+escapement  by  introducing  an  inner  theoretical  terminal 
+to  the  balance-spring. 
+Fig.  74  shows  the  Lossier  terminal  applied  in  this  way, 
+and  also  the  form  of  collet  which  is  needed  to  meet  the 
+requirements  of  the  curve.  This  collet  has  to  be  carefully 
+constructed  and  poised.  The  effective  length  of  the 
+terminal  commences  directly  the  spring  leaves  the  collet 
+and  ends  on  reaching  the  last  point  of  the  volute.  The

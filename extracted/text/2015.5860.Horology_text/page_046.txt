@@ -1,0 +1,33 @@
+PENDULUMS 
+first  place,  there  are  two  causes  which  will  bring  a   swinging 
+pendulum  to  rest : — 
+(1)  Resistance  offered  by  the  density  of  the  air,  and 
+(2)  Friction  at  the  suspension. 
+Without  these  a  pendulum  would  remain  in  perpetual 
+motion. 
+Then,  in  the  case  of  a   clock  pendulum,  other  troubles 
+arise  which  tend  to  cause  variation  in  the  time-keeping, 
+namely 
+(1)  Changes  of  temperature  (“  temperature  error  <’), 
+(2)  Difference  in  the  length  of  arc  described  (“  cir- 
+cular error  ”),  and 
+(^)  Interference  of  the  escapement. 
+Barometric  error,  being  small,  is  not  a   serious  matter  in 
+the  case  of  ordinary  clocks,  though  for  very  accurate  astro- 
+nomical regulators  it  does  become  an  important  considera- 
+tion. The  usual  method  of  reducing  this  error  to  a 
+minimum  is  to  mount  the  clock  in  an  airtight  case,  so  that 
+it  can  be  subjected  to  constant  air  pressure. 
+Friction  at  the  suspension  is  reduced  as  far  as  possible 
+by  using  a   short  thin  piece  of  ribbon  steel.  The  residual 
+friction  is  then  due  to  the  internal  displacement  of  the 
+molecules  in  the  process  of  bending,  known  as  molecular 
+friction.  It  should  be  mentioned  that  isochronal  adjust- 
+ment is  made  possible  by  cutting  a  hole  of  appropriate 
+dimensions  in  the  steel  suspension  spring.  Other  forms  of 
+suspension  are  sometimes  employed,  such  as  silk  or  knife- 
+edge,  but  they  generally  have  disadvantages  where  clockwork 
+is  concerned. 
+Circular  error,  again,  is  not  great  and  is  reduced  to  a 
+minimum  by  making  the  pendulum  describe  the  shortest 
+arcs  possible.  As  previously,  mentioned,  when  Huyghens

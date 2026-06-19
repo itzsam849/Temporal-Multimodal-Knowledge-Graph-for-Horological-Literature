@@ -1,0 +1,34 @@
+ELECTRICAL  CLOCKS 
+the  long  period  of  sterility  in  the  advancement  of  electrical 
+horology. 
+One  of  Bain’s  clocks  may  still  be  seen  (and  usually  work- 
+ing) in  the  Science  Museum  at  South  Kensington.  The 
+pendulum  of  this  clock  carries  a  coil  in  place  of  the  bob, 
+which  moves  in  the  field  between  two  fixed  magnets  with 
+North  poles  adjacent.  One  of  these  attracts  the  coil  and 
+the  other  repels,  and  the  pendulum  is  arranged  to  receive 
+impulse  only  when  passing  to  the  right.  This  is  effected 
+by  means  of  a   “   make  and  break  ”   which  consists  of  a   slide 
+moved  to  and  fro  by  a  pin  half-way  down  the  pendulum 
+rod.  The  ends  of  the  slide  turn  down  at  right  angles  and 
+pass  along  grooves  cut  diametrically  across  two  gold  and 
+agate  pieces,  one  at  each  end.  When  the  points  rest  on 
+the  sections  of  gold,  contact  is  made  ;   but  when  the  points 
+are  on  the  agate,  the  circuit  is  interrupted.  Should  the 
+pendulum  receive  more  impulse  than  desirable,  so  that  the 
+amplitude  of  the  arc  becomes  excessive,  then  the  slide  is 
+carried  farther  towards  the  left  and  off  the  gold  piece, 
+with  the  result  that  no  contact  is  made  and  the  pendulum 
+receives  no  impulse  on  the  following  beat.  The  clock  itself 
+is  of  a   usual  type,  but  has  no  weight  or  other  motive  power, 
+since  the  pendulum  receives  impulse  independently.  The 
+escapement,  therefore,  is  formed  in  such  a   way  as  to  be 
+driven  by  the  pendulum  and  the  order  of  the  going  is  thus 
+reversed.  Reference  is  made  later  to  a  clock  introduced 
+by  C.  Bentley  which  follows  very  closely  the  principle 
+first  devised  by  Bain. 
+Generally  speaking,  it  may  be  preferable  to  think  of 
+electrical  clocks  as  comprising  two  main  groups,  namely. 
+Primaries  and  Secondaries;  or  Time  Transmitters  and 
+Time  Recorders.  The  clocks  in  each  group,  however,  may 
+differ  considerably  in  principle  and  application.

@@ -1,0 +1,106 @@
+INDEX 
+Acceleration,  40;  angular, 
+148  
+. 
+ ^ 
+Addenda,  in  gearing,  6o 
+Adjusting  rod,  193 
+Alarunis,  carriage  clock,  104 
+All-or-nothing  piece  (repeater),  221, 
+222,  226,  231 
+Altitude,  14,  18 
+Amant,  52 
+American  negative-set  keyless  me- 
+chanisms, 206 
+American  watches,  origin,  141 
+sizes  of  movements,  135 
+Anchor  escapement  (see  Escapements, 
+recoil). 
+Aphelion,  6 
+Aries,  first  point  of,  12,  17 
+Arnold,  John,  23,  245 
+Auxiliary  compensation  (see  Bal- 
+ances) . 
+Bain,  Alexander,  io6,  119 
+Balance  cock,  circular,  for  posi- 
+tional timing,  170 
+Balances,  chronometer,  250,  watch, 
+146 
+auxiliary  compensation,  251 
+bimetallic,  155,  245 
+brass  and  nickel-steel,  162,  253 
+centrifugal  error,  171,  253 
+compensation,  155 
+Earnshaw’s,  250 
+gold,  155 
+Guillaume’s,  253 ;   researches,  159 
+Kullberg’s,  251 
+middle-temperature  compensation, 
+159,  250 
+non-magnetic,  163 
+plain,  155 
+temperature  compensation,  155 
+theory  and  formulae,  147 
+time  of  vibration  of,  15 1 
+Villarceau’s  deductions,  158 
+Balance-springs,  146,  164;  chrono- 
+meter, 250 
+“   Br6guet  ”   overcoil,  165 
+curb  pins,  function  of,  170 
+“   dead  ”   coil,  165,  169 
+Elinvar,”  163,  255 
+helical,  254 
+middle-temperature  error  ex- 
+plained, 159 
+Balance-springs,  nickel-steel  alloy, 
+255 
+overcoils  (see  theoretical  ter- 
+minals) . 
+palladium  alloy,  164,  254 
+pinning-in  at  the  collet,  correct 
+position,  169  • 
+position  errors,  adjustment  for, 
+169,  171,  235,  241 
+steel,  164,  254 
+theoretical  terminals,  165,  254 
+calculation  to  determine  correct 
+formation,  166 
+centre  of  gravity,  166,  eccentric, 
+•  171,  241 
+Grossmann’s  demonstrations, 
+167,  169 
+inner  coil,  application  to,  and 
+purpose,  1 71 
+Lossier's  design,  167,  171,  254 
+Otto's  design,  172 
+Phillips'  research,  165 
+theories  concerning,  148 
+Wright's  enunciation,  154 
+Barraud  and  Lund's  system  of 
+synchronising  electrically,  131 
+Barrel  ratchet  (keyless),  198,  200,  203 
+Bartrum,  C.  O.,  34 
+Bassermann- Jordan,  Dr.  Ernst  von, 
+82 
+“Beckmann”  (Hipp- trailer)  clock, 
+121 
+Bending  moment,  150 
+Bentley,  C.,  107,  120 
+”   Bentley  "   clock,  120 
+Berthould,  Ferdinand,  23, 159,  245 
+Bevel  work  (see  Turret  clocks). 
+Bevel  or  crown  wheels  (see  Keyless 
+parts),  198 
+Bloxham,  J.  M.,  53 
+Bolt  spring  (see  Keyless  parts) . 
+Bonniksen,  171,  235,  237 
+Boulle  (or  Buhl)  clocks,  84 
+Bracket  clocks,  84,  99 
+Brass  and  steel  pendulums  (see  Pen- 
+dulums). 
+Br^guet,  Abraham  Louis,  23,  165, 
+171.  234 
+**  Breguet  ”   overcoil  (see  Balance- 
+springs)  . 
+”   Breguet  ’’wheel  (see  Keyless  parts). 
+British  Museum,  134

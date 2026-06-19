@@ -1,0 +1,36 @@
+10 
+HOROLOGY 
+station  is  not  on  the  Greenwich  meridian,  he  has  also  to 
+make  a   correction  for  longitude.  The  sundial,  in  this 
+case,  is  not  revealing  Greenwich  local  solar  noon  as  well 
+as  the  observer’s  local  solar  noon.  Let  it  be  assumed  that 
+observations  are  made  from  Coventry,  meridian  l°  30'  W., 
+which,  converted  into  a   time  period  by  multiplying  by  4, 
+equals  6  minutes  o   seconds  ;   then,  when  the  sundial  indicates 
+XII  o’clock  it  will  have  been  solar  noon  at  Greenwich 
+6  minutes  earlier.  Conversely,  when  it  is  solar  noon  at 
+Coventry,  Greenwich  solar  time  is  12  hours  6  minutes 
+o   segonds,  and  if  the  equation  of  time  is  “   sun  after  clock  ” 
+5  minutes,  the  observer’s  mean  time  clock  at  Coventry 
+should  indicate  5  minutes  more  or  12  hours  il  minutes 
+o   seconds  Greenwich  mean  time  (G.M.T.). 
+Simple  though  this  method  may  appear,  it  is,  for  obvious 
+reasons,  not  a   very  practical  one.  The  sun  has  a   habit  of 
+disappearing  behind  a   cloud  at  the  critical  moment  or 
+casts  a   blurred  shadow,  so  that  a   more  reliable  procedure 
+has  to  be  adopted. 
+The  Transit  Instrument.  The  most  accurate  observa- 
+tions can  only  be  made  through  a   telescope  of  a   special 
+design,  known  as  a   transit  instrument  (Plates  I  and  II). 
+This  is  a   telescope  pivoted  and  fixed  very  rigidly  at  an 
+observer’s  station  in  such  a   way  that  it  can  only  move  about 
+an  east- west  axis  and  only  reveal  objects  as  they  cross  th'e 
+meridian  and  appear  highest  in  the  heavens  to  the  observer. 
+An  adjustable  frame  is  provided  within  the  tube,  carrying 
+five  or  some  other  odd  number  of  equally  spaced  vertical 
+spider  threads,  together  with  one  horizontal,  all  being 
+situated  in  the  focal  plane  of  the  eyepiece  and  object  glass. 
+One  of  the  bearings  is  hollow,  so  that  the  light  from  a   side 
+lamp  may  penetrate  the  interior  of  the  tube  and  illuminate 
+thesS  spider  lines.  The  centre  vertical  line  is  adjusted  in 
+the  optical  axis  of  the  instrument  and  an  image  is  observed

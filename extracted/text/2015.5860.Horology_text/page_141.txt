@@ -1,0 +1,19 @@
+1 14  HOROLOGY 
+up  and  down.  Frictional  contact  is,  however,  actually 
+made  on  their  motion  being  arrested  by  the  end  of  a  finger 
+rotating  with  the  count  wheel.  This  occurs  with  every 
+half  revolution  of  the  count  wheel  when  the  pendulum  is 
+travelling  to  the  left  and,  as  soon  as  the  circuit  is  closed,  the 
+armature,  A,  is  attracted,  contact  at  Pg  is  broken  and,  at 
+the  same  time,  the  pin  on  the  pivoted  lever,  L,  rides  over 
+Fig.  45. — Illustrating  the  “   Lowne  "   primary. 
+the  tail  of  the  armature,  A.  The  armature  is  thus  locked, 
+the  impulse  lever,  K,  is  set  into  the  catch,  /,  and  the  impulse 
+spring,  S,  compressed.  As  the  crutch  completes  its  return 
+vibration,  the  projection,  P,  depresses  the  lever,  Z,  which 
+in  turn  releases  the  armature,  A.  The  impulse  spring,  S, 
+then  raises  the  armature  and  with  it  the  impulse  rod,  K, 
+as  well  as  the  crutch  through  which  the  actual  impulse 
+is  transmitted  to  the  pendulum.  The  adjustable  disc,  B, 
+provides  a   means  of  controlling  and  regulating  the  speed 
+of  the  armature.

@@ -1,0 +1,34 @@
+EPICYCLIC  TRAINS 
+fore,  have  to  be  observed  in  the  calculation  of  karrusel  and 
+tourbillon  trains. 
+Expressed  as  a   formula  similar  to  that  for  ordinary 
+trains,  epicyclic  trains  may  be  treated  as  follows  :   C,  T,  F,  E 
+represent,  as  before,  the  numbers  of  teeth  in  the  centre, 
+third,  fourth  and  escape  wheels  respectively,  and  t,  /,  e, 
+the  numbers  of  teeth  in  their  corresponding  pinions. 
+N   —   the  number  of  revolutions  of  the  carriage  per 
+hour.  The  sign  between  the  two  terms  of  the  formula 
+is  plus  or  minus  according  to  whether  the  direction  of 
+rotation  of  the  carriage  is  contrary  to  or  the  same  as  that 
+of  the  fourth  wheel. 
+Vibs.  of  balance  per  hour  =   ± 
+To  meet  the  requirements  of  a   seconds  train  the  formula 
+CF 
+can  be  modified,  because  then  .=  60  and,  with  the  usual 
+15-tooth  escape  wheel,  the  expression  by  substituting 
+will  become 
+fz-u  1.  iSooT  ±   xoNF 
+Vibs.  per  hour  =   
+  . 
+^ 
+ e 
+The  train  generally  employed  in  karrusel  watches  is 
+1 8,000,  which  equals  five  beats  to  the  second,  and  the 
+equation  resolves  itself  into  : — 
+iSooF  db  ^oNF  —   i8,ooO(?, 
+60F  ±   NF  =   600^. 
+Similarly  a   14,400  train,  beating  four  to  a   second  can  be 
+reduced  to  the  simple  formula  : — 
+60F  i   NF  =   480^. 
+The  carriage  is  usually  driven  by  the  third  pinion,  though 
+sometimes  it  is  through  a   separate  head  on  the  third  arbor.

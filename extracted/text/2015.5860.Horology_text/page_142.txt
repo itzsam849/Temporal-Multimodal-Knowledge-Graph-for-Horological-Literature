@@ -1,0 +1,21 @@
+ELECTRICAL  CLOCKS 
+The  "   Princeps  ”   Primary.  One  of  the  latest  intro- 
+ductions into  the  field  of  electrical  horology  is  the  “   Prin- 
+ceps ”  clock,  the  pendulum  of  which  also  receives  spring 
+impulses.  A   noticeable  deviation  from  the  usual  custom 
+in  the  construction  of  these  clocks  is  that  impulse  is  given 
+with  alternate  beats  and  no  count  wheel  is  employed. 
+The  electrical  part  of  the  mechanism  consists  of  a  polarised 
+electro-magnet  arrangement  known  as  the  reverser,  which 
+is  shown  diagrammatically  in  Fig.  46.  An  armature  in  the 
+the  “   Princeps  "   primary.  method  of  giving  impulse. 
+form  of  a   rocker  arm,  is  attracted  first  to  one  solenoid 
+and  then  to  the  other,  according  to  the  direction  of  the 
+flow  of  current,  this  being  dictated  by  the  movement  of  the 
+pendulum,  P,  between  two  contact  springs.  Si,  S2.  With 
+the  change  over  of  the  armature,  A,  the  contact  arm,  C,  also 
+passes  between  the  points,  iVj,  iVg,  and  by  this  means 
+closes  a   secondary  circuit  for  synchronising  purposes.  Fig. 
+47  shows  diagrammatically  the  pendulum  viewed  from 
+above  and  the  method  whereby  impulse  is  given.  The 
+pendulum,  P,  vibrates  between  the  two  contact  springs,

@@ -1,0 +1,35 @@
+WATCH  ESCAPEMENTS 
+faces.  Of  the  remaining  half  tooth,  amounting  to  an  angle 
+of  12°,  the  pallet  faces,  cover  10°,  being  5°  on  each  side  of 
+the  angle  of  60°  and  2°  to  allow  for  clearance  and  drop. 
+The  pallet  staff  centre  is  at  the  intersection  of  chords  through 
+the  pallet  face  angles  of  10°. 
+The  angle  of  motion  of  the  pallets  corresponding  to  the 
+lever  arc  already  mentioned  is  11°  and  this  is  divided  so 
+that  2°  are  allowed  for  locking  and  9°  for  impulse.  It  then 
+follows  that  the  impulse  faces  of  both  pallets  must  be 
+tangents  to  the  common  circle  known  as  the  “   impulse 
+tangent  circle.*”  This  circle  is  derived  from  a   line  which 
+commences  at  the  corner,  AT,  of  the  entrance  pallet,  passes 
+through  the  angle  of  10°  and  continues  until  it  reaches  the 
+pallet-path  circle  at  H.  Projected  still  farther,  this  line 
+determines  the  radius  of  the  impulse  tangent  circle,  and  the 
+impulse  plane  of  the  exit  pallet  is  also  necessarily  a   tangent 
+to  this  circle.  The  term  “   circular  pallets  ”   distinguishes 
+this  form  from  another  described  as  pallets  with  “   equidistant 
+lockings,”  where  the  locking  takes  place  at  equal  distances 
+from  the  pallet  centre,  with  the  result  that  one  pallet 
+arm  is  longer  than  the  other.  These  escapements 
+are,  however,  only  met  with  experimentally  in  English 
+work. 
+Draw  is  effected  by  inclining  the  locking  surfaces  of  the 
+pallets  12°  from  the  tangents  to  the  pallet-path  circles  at 
+the  locking  corners,  K,  K^.  In  the  figure  the  action  is 
+taking  place  at  the  entrance  pallet,  but  there  is  a   similar 
+amount  for  the  exit  pallet  at  the  moment  of  acting  there. 
+1°  is  provided  for  run  to  the  bankings.  It  will  be  noticed 
+that  as  the  angle  for  draw  is  taken  from  the  locking  corner 
+of  the  pallet  and  the  actual  locking  takes  place  2°  above, 
+the  tip  of  the  tooth  passes  through  the  12°  before  reaching 
+the  pallet  and  prior  to  the  action  of  draw  taking  place. 
+This  position  of  the  topth  is  denoted  by  the  line  marked

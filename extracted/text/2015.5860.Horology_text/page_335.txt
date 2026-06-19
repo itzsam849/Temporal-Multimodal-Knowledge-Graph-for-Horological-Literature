@@ -1,0 +1,36 @@
+SUPPLEMENT 
+^8 1 
+is  not  at  all  rapid.  It  is  said  that  the  “   working  time  ” 
+of  a   machine  is  only  two-thirds  or  three-quarters  of  the 
+“   running  time.” 
+In  the  “   generation  process,  the  cutter  for  involute 
+teeth  is  a   hob  or  worm  with  a   straight-sided  thread,  such 
+that  the  angle  of  the  thread  is  equal  to  the  pressure  angle, 
+and  they  are  ground  'to  shape  as  accurately  as  possible  after 
+hardening.  These  bobbing  cutters  are  simply  “   worms  ” 
+of  six  to  ten  turns  (Fig.  no),  produced  in  a   screw-cutting 
+lathe  and  then,  cross ‘cut  longitudinally  with  about  fifteen 
+indentations,  in  order  to  provide  a  number  of  cutting 
+faces.  In  a  cutter  having  6  threads  and  15  cross-cuts, 
+there  arfi  thus  as  many  as  90  cutting  faces,  and,  owing  to 
+the  large  number,  resharpening  is  not  necessary  as  frequently 
+as  in  the  case  of  ordinary  milling  cutters.  Furthermore, 
+the  cutter  retains  its  true  section,  despite  grinding  until 
+it  is  worn  out.  The  ordinary  backed  out  cutter  changes 
+both  size  and  form  with  successive  sharpenings  owing  to 
+clearance. 
+The  actual  generation  arises  from  the  combined  effect 
+of  the  rotation  of  both  cutter  and  blank,  each  about  its  own 
+axis,  together  with  a  downward  motion  of  the  cutter  at 
+right  angles  to  the  blank.  The  blank  or  stack  of  blanks  has 
+to  revolve  at  the  correct  speed  whilst  the  bobbing  cutter  is 
+fed  through  them,  after  the  manner  of  an  ordinary  worm 
+gearing  (Fig.  1 1 1),  the  worm  engaging  with  the  teeth  of  the 
+wheel  as  it  cuts  them. 
+The  generation  principle  makes  it  possible  to  use  one 
+cutter  for  all  numbers  of  the  same  pitch,  and  it  is  only 
+necessary  to  set  the  gears  of  the  machine  to  the  correct 
+ratio — that  is,  for  N   teeth  in  the  wheel,  N   turns  of  the  cutter 
+to  I  of  the  blank.  Taking  the  example  of  a   6o-tooth  wheel, 
+the  gear  ratio  equals  60  turns  of  the  cutter  to  i  of  the  blank. 
+The  more  teeth  in  the  wheel,  the  straighter  will  be  the

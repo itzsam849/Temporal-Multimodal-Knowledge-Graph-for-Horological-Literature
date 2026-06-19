@@ -1,0 +1,39 @@
+46  '  HOROLOGY 
+dassification  of  Escapements.  Primarily,  escapements 
+fall  into  two  classes,  namely,  “   recoil  ”   and  “   dead-beat,” 
+but  the  latter  are  subdivided  into  “   frictional  rest  ”   and 
+“   detached  ”   types. 
+In  escapements  which  recoil,  the  wheel  is  driven  back- 
+ward slightly,  as  in  the  verge,  by  the  continued  motion  of 
+the  pendulum  after  impulse  has  been  given  and  the  next 
+tooth  has  fallen  on  the  locking.  Dead-beat  escapements 
+show  no  such  recoil,  the  locking  faces  of  the  pallets  and  the 
+teeth  of  the  wheel  being  so  formed  as  to  cause  the  wheel 
+t<i  remain  stationary  whilst  the  pendulum  completes  its 
+arc  and  returns  to  the  position  for  receiving  impulse. 
+This  period  of  rest  on  the  locking  may  be  either  frictional 
+or  quite  detached  from  the  motion  of  the  pendulum.  In 
+the  former  case,  the  power  behind  an  escape  wheel 
+continues  to  press  each  tooth  in  turn  against  the  moving 
+surface  of  the  pallets,  causing  friction — but  in  the  latter 
+case  the  power  is  cut  off,  as  it  were,  from  the  pallets 
+whilst  the  pendulum  is  permitted  to  swing  freely. 
+Clock  escapements  only  are  being  dealt  with  in  this 
+chapter,  and  their  names,  grouped  into  their  respective 
+categories,  are  given  in  Table  I. 
+Table  I. — Clock  Escapements 
+Dead-Beat 
+Recoil 
+Frictional  rest 
+■jHil 
+Verge,  or  Crown  wheel. 
+‘  Graham  ’  dead-beat. 
+Gravity. 
+Recoil  or  Anchor. 
+Pin  wheel. 
+Half-dead. 
+Pin  pallet  (with  backward- 
+Pin  Pallet  (with  radial  or 
+fdrward-cut  teeth  to 
+escape  wheel). 
+cut  teeth  to  escape  wheel).

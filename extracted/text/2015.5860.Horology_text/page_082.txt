@@ -1,0 +1,33 @@
+TRAINS,  MOTION  WORKS  AND  GEARING  63 
+and  this  represents  an  angle  on  the  circumference  of  or 
+22' 5  
+degrees  (22°  30'),  for  tracing  the  complete  epicycloidal 
+curve,  only  part  of  which  is  required  for  the  addenda. 
+Half  the  complete  curve  is  shown  on  the  right-hand  side 
+of  the  figure.  The  pitch  of  the  wheel  covers  an  angle 
+equal  to  360  degrees  divided  by  the  number  of  teeth,  i.e., 
+or  5‘625  degrees  (5°  37'  30"),  and  is  equally  occupied 
+by  a  tooth  and  a   space.  The  addendum  of  a   tooth  above 
+and  the  radial  flank  below  the  pitch  circle  each  occupies^ 
+half  the  pitch. 
+If  it  be  assumed  that  the  wheel  has  a   pitch  diameter  of 
+64  mm.,  then  the  pinion  diameter  is  8  mm.,  and  the  pitch 
+of  the  wheel  is  the  pitch  circumference  (nd)  divided  by  the 
+number  of  teeth,  64,  thus, 
+3' 14  X   64 
+  i-  _ 
+64  ^ 
+If  the  addendum,  as  has  been  shown,  is  to  be  half  the  pitch 
+in  height,  then  the  pitch  diameter  must  be  increased  by  the 
+height  of  two  addenda,  one  on  each  side,  to  give  the 
+outside  diameter  of  the  wheel.  It  is  on  the  circumference 
+about  this  diameter  that  the  two  epicycloidal  curves, 
+approaching  from  opposite  directions,  meet. 
+It  is  customary  for  the  wheel  pitches  to  be  occupied 
+equally  by  a   tooth  and  a   space,  though  in  pinions  the  space 
+generally  takes  up  two-thirds  and  the  leaf  one-third.  In 
+the  former  case,  therefore,  the  outside  diameter  of  the 
+wheel,  i.e.,  the  diameter  of  the  blank  before  being  cut,  is 
+given  by : — 
+pitch  diameter  -f-  circular  pitch. 
+In  the  case  of  the  pinion,  if  used  as  a  driver  with  fewer

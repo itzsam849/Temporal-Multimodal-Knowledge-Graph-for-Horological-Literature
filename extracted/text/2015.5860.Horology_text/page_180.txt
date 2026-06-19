@@ -1,0 +1,40 @@
+BALANCES  AND  BALANCE-SPRINGS  153 
+These  matters,  however,  will  be  referred  to  again  in 
+dealing  with  compensation  balances.  Of  the  remaining 
+factors,  the  length  of  spring  and  the  mass  of  the  balance 
+should  be  noticed.  From  the  formula,  the  time  of  vibra- 
+tion is  proportional  to  and  ijL,  thus 
+<x  m   and  L. 
+Mass  is  proportional  to  weight,  so  that 
+oc  weight. 
+The  effect  of  this  is  that  a   balance  can  be  brought  to 
+time,  neglecting  temperature,  by  adjusting  the  length  of 
+the  spring  or  altering  the  weight  of  the  balance. 
+The  following  examples  may  serve  as  a   practical  illus- 
+tration : 
+Example  1.  A   watch  is  losing  half  an  hour  a  day  with  a   balance 
+weighing  i'2  grammes.  What  should  the  correct  weight  be  ? 
+The  balance  is  too  heavy  and  only  23J  hours  are  recorded  instead  of  24, 
+thus : — 
+w   :  1-2  ::  (23-5)2  :  
+(24)2; 
+(23’S)^  X   1-2 
+(2# 
+_   
+662-7 
+=   1-15  (approx.)  grammes. 
+Example  2.  A   watch  is  gaining  half  an  hour  a  day  with  a   balance- 
+spring 240  mm.  long.  What  should  the  correct  length  of  spring  be  ? 
+The  spring  is  too  short  and  must  be  “   let  out.”  The  watch  is  recording 
+24-5  hours  instead  of  24,  thus  -. — 
+i   :   240  :   :  
+(24-5)2  :  
+(24)*; 
+2;  _   
+(24'S)^  X   100 
+24 
+  600-25 
+“   H 
+=   250  mm.  (approx.). 
+It  will  be  seen,  therefore,  that  a  plain  balance  consisting 
+only  of  a   rim  and  very  slender  arms  and  centre,  combined

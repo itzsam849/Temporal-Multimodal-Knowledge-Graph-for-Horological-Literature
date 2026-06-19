@@ -1,0 +1,22 @@
+{
+  "document_id": "sample_watch_manual",
+  "source_file": "C:\\Users\\itzsa\\Downloads\\final rag\\data\\sample_watch_manual.pdf",
+  "filename": "sample_watch_manual.pdf",
+  "page_count": 1,
+  "extracted_at": "2026-06-18T05:18:20.704695+00:00",
+  "text_dir": "C:\\Users\\itzsa\\Downloads\\final rag\\extracted\\text\\sample_watch_manual",
+  "images_dir": "C:\\Users\\itzsa\\Downloads\\final rag\\extracted\\images\\sample_watch_manual",
+  "pages": [
+    {
+      "page_number": 1,
+      "text_file": "page_001.txt",
+      "char_count": 61,
+      "image_count": 0,
+      "images": []
+    }
+  ],
+  "stats": {
+    "total_images": 0,
+    "total_chars": 61
+  }
+}

@@ -1,0 +1,29 @@
+2I8 
+HOROLOGY 
+usual  requirements.  Some  are  even  constructed  to  show 
+hundredths  of  a   second.  Fig.  94  illustrates  the  start,  stop 
+and  fly-back  mechanism  arranged  under  the  dial  of  a   tenths- 
+second  timer.  On  depressing  the  button,  the  lever,  L, 
+propels  the  turreted  ratchet,  R,  and  the  lever.  A,  is  deflected 
+by  its  tail  being  admitted  into  the  space  between  two  turrets. 
+This  action  releases  the  hold,  on  the  rim  of  the  balance,  of  a 
+fine  brass  pin  inserted  in  the  end  of  lever  A,  and  passed 
+through  a   hole  in  the  plate.  The  zero  lever,  Y,  which  has 
+two  arms  acting  against  the  centre  and  minute-recording 
+{a)  (b) 
+Fig.  95. — The  cam-pipe  mechanism  in  a   Swiss  timer. 
+(a)  The  heart-cam  and  keyed  pipe. 
+(b)  The  long  arbor  with  a   turned  groove  to  receive  the  cam-pipe. 
+cams  respectively,  is  at  the  same  time  withdrawn  by  mount- 
+ing an  opposite  turret.  The  figure  shows  the  mechanism 
+in  the  second  or  stopped  position  prior  to  being  returned 
+to  zero  at  the  third  operation. 
+The  train  is  arranged  so  that  the  barrel  drives  directly 
+into  a   pinion  with  a   long  arbor  carrying  a   heart-cam  and 
+the  minute-recording  hand.  When  the  mechanism  is  run- 
+ning, this  hand  consequently  proceeds  continuously  instead 
+of  being  advanced  only  once  a   minute  and  makes  one 
+complete  rotation  in  15  minutes.  The  wheel  mounted  on 
+the  minute-recording  pinion  gears  with  the  centre-seconds 
+pinion  through  an  intermediate  wheel  and  pinion  and  the 
+centre-seconds  wheel  runs  into  the  escape  pinion.  To

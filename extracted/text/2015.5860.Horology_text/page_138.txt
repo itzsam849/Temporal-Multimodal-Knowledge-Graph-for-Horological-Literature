@@ -1,0 +1,21 @@
+ELECTRICAL  CLOCKS 
+III 
+is  made  every  2   seconds  instead  of  every  30  seconds,  and 
+half-minute  advances  of  the  secondaries  are  made  in  rapid 
+succession.  Provision  is  also  made  in  this  system  for  giving 
+warning  of  failing  current  supply  by  sounding  a   bell  or 
+lighting  a  lamp.  If  the  supply  becomes  too  weak  to  reset 
+the  gravity  impulse  lever,  the  magnet  is  assisted  by  the 
+pendulum  itself  raising  the  impulse  roller  during  the  swing 
+to  the  left  and  closing  an  auxiliary  circuit. 
+Fig.  43.— Illustrating  the  “   Pulsynetic  ”   primary. 
+The  “   Ptdsynetic  ”   Primary.  The  “Pulsynetic” 
+(formerly  known  as  the  Parsons  and  Ball)  system  shown  in 
+Fig.  43  is  very  similar  to  the  one  just  described.  In  this 
+case,  however,  it  will  be  seen  that  the  count  wheel  is  pushed 
+instead  of  pulled  whilst  the  pendulum  is  proceeding  to  the 
+right.  One  of  the  ratchet  teeth  on  the  count  wheel,  JV ,  
+is 
+cut  deeper  than  the  rest  and  when  the  arm,  F ,  drops  into 
+it,  the  detent,  D,  which  normally  is  missed  on  account  of 
+the  recess,  becomes  deflected  and  releases  the  catch,  C,  to

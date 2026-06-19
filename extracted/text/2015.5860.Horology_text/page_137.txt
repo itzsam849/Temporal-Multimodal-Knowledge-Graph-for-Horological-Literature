@@ -1,0 +1,35 @@
+lio  HOROLOGY 
+every  revolution  disengages  the  catch,  C,  thus  releasing 
+the  lever,  L.  The  roller,  R,  drops  on  the  pendulum  pro- 
+jection, M,  and  in  descending  the  inclined  plane  a   gravity 
+impulse  is  provided  just  as  the  pendulum  is  crossing  the 
+line  of  centres.  At  the  end  of  its  fall,  the  lever,  L,  makes 
+contact  with  the  armature.  A,  which,  being  thus  attracted 
+to  the  electro-magnet,  E, 
+throws  back  the  lever,  Z, 
+over  the  catch,  C.  Con- 
+tact is  broken  and  the 
+armature  falls  away,  leav- 
+ing the  lever,  with  its 
+impulse  roller,  locked  in 
+position. 
+Simultaneously  with  the 
+making  of  contact  for  re- 
+setting the  gravity  impulse 
+lever,  the  same  contact  is 
+used  for  closing  another 
+circuit,  so  that  a  system 
+of  secondary  clocks  may 
+Fig.  42.— Illustrating  the  "Synchro-  be  synchronised.  Should 
+nome  "   design  of  electrical  primary.  alteration  Or 
+adjustment  for  time,  the  operation  of  correcting  them 
+is  carried  out  from  the  primary  or  master  clock  by 
+means  of  the  control  lever,  S.  This  is  capable  of  being 
+moved  by  hand  from  its  normal  position,  N,  as  shown,  to 
+two  other  positions,  raising  at  the  same  time  the  pawl 
+extending  from  the  projection,  M.  At  position,  R,  the 
+pawl  is  raised  free  of  the  count  wheel  and  progress  of  the 
+secondaries  is  retarded  for  2,  4,  6,  8,  10  seconds  and  so  on  as 
+required.  At  position  A,  however,  the  pawl  is  raised  so 
+high  that  with  every  alternate  beat  the  catch,  C,  is  disen- 
+gaged and  the  impulse  unlocked,  with  the  result  that  contact

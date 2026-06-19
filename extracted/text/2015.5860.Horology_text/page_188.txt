@@ -1,0 +1,21 @@
+BALANCES  AND  BALANCE-SPRINGS  i6i 
+An  equation  of  the  same  form  expresses  the  variation  in 
+the  modulus  of  elasticity  with  changing  temperature, 
+a   and  /3  being  replaced  by  corresponding  coefficients  of 
+elasticity.  • 
+In  metals  and  alloys  which  behave  normally  the  two 
+coefficients  of  expansion  are  positive  whilst  those  of  elasticity 
+are  negative. 
+Fig.  yob. — Comparing  the  effects  of  the  thermal  expansion  of  brass  and  steel 
+with  the  effects  of  thermal  change  in  the  modulus  of  elasticity  of  a 
+steel  balance-spring. 
+In  order  to  obtain  perfect  compensation  or,  in  other 
+words,  a   constant  rate  at  all  temperatures,  it  is  necessary 
+to  ensure  that  the  mechanical  means  adopted  for  auto- 
+matically counteracting  the  natural  variation,  is  such  that 
+every  detail  appertaining  to  the  cause  of  error  is  carefully 
+taken  into  account.  That  is  to  say,  it  is  not  sufficient  to 
+settle  on  a   means  of  compensation  based  on  linear  thermal 
+expansion  alone ;   the  quadratic  law  must  also  be  followed. 
+If  this  condition  cannot  be  attained  with  uniformity 
+M

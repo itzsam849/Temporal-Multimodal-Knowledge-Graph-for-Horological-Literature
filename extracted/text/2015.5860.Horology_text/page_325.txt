@@ -1,0 +1,30 @@
+Time  iSleasurement. 
+(See  pages.  I2,  13.) 
+The  fact  that  certain  types  of  astronomical  clocks  have 
+attained  in  recent  yearS  such  a  high  degree  of  accuracy, 
+even  in  terms  of  thousandths  of  a   second,  makes  it  necessary 
+to  review  the  more  critical  features  of  sidereal  time.  The 
+slight  irregularities  in  the  precession  of  the  equinoxes  are 
+known  as  “   nutation,”  and  these  are  brought  about  by  a 
+combination  of  different  effects  of  the  sun  and  the  moon 
+upon  the  earth’s  rotation,  which  is  no  longer  believed  to 
+be  constant.  Sidereal  days  are  not,  therefore,  of  equal 
+length,  and  for  purposes  of  adjustment  a  “   mean  equinox 
+of  date  ”   is  imagined  as  a   point  proceeding  along  the 
+equator  at  a   uniform  rate.  The  difference  in  R.A.  between 
+the  true  equinox  and  the  mean  is  described  as  “   nutation 
+in  right  ascension,”  and  may  vary  between  ±i-2  seconds 
+over  a   period  of  18  years. 
+Sidereal  Time  is  thus  to  be  considered  from  two  aspects — 
+namely,  “   true  sidereal  time  ”   as  determined  by  transit 
+observations  of  the  stars,  and  “   uniform  sidereal  time  ”   as 
+recorded  by  the  sidereal  clock,  which  is  equal  to  true  sidereal 
+time  minus  nutation  in  R.A.  The  Nautical  Almanac  has 
+been  altered  in  form  to  include  these  functions  to  three 
+places  of  decimals.  The  daily  values  for  nutation  in  R.A. 
+are  shown  in  the  “   Sun  Tables  ”   and  the  corresponding 
+values  for  true  sidereal  time  with  the  aid  of  which  uniform 
+sidereal  time  can  be  ascertained.  If  the  nutation  in  R.A. 
+sign  is  minus,  the  value  is  added  to  true  sidereal  time. 
+From  the  foregoing  it  will  be  noticed  that  an  analogy 
+exists  between  true  sidereal  time  and  apparent  solar  time,  as

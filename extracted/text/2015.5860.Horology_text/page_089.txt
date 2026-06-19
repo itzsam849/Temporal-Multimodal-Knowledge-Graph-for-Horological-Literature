@@ -1,0 +1,39 @@
+HOROLOGY 
+70 
+smallest  radius  so  that  at  all  the  acting  points  the  force 
+is  reduced  but  the  distance  increased,  yet,  excepting  for 
+loss  by  friction,  the  work  done  is  everywhere  equal  to  that 
+performed  by  the  weight. 
+The  formula  for  computing  the  length  of  fall  of  a   weight 
+or  the  number  of  turns  made  by  a  given  barrel,  as  the  case 
+may  be,  is  as  follows : — 
+2V  =   —   - 
++   ty 
+where  N   is  the  total  number  of  turns  of  the  barrel ;   dy 
+the  diameter  of  the  barrel ;   L,  the  length  of  line ;   and  t,  the 
+thickness. 
+Example.  What  would  be  the  necessary  diameter  of  a  barrel  making  16 
+turns,  if  the  case  admitted  a  fall  of  6  ft.  ins.  and  a  double  line  in.  thick 
+were  to  be  used  ? 
+From  the  above  formula  : 
+^   L 
+^   78:s  
+, 
+3’I4i6  X   16 
+^   
+78-5  -   3-1416 
+50'26s6 
+=   r5  ins.  (approx.). 
+Maintaining  Works.  Before  passing  from  this  subject, 
+reference  must  be  made  to  a   device  known  as  the  “   maintain- 
+ing power.”  When  a   weight  has  come  to  the  end  of  its 
+fall  and  requires  to  be  rewound,  the  action  of  winding 
+produces  a   tendency  to  reverse  the  motion  of  the  train  and 
+drive  the  clock  backwards.  The  maintaining  power  averts 
+this  tendency  and  keeps  the  mechanism  going  whilst  being 
+rewound.  In  practice,  the  system  adopted  for  this  purpose 
+may  differ  slightly  in  form,  but  the  usual  application  is  by 
+means  of  a  click  or  “   detent  ”   
+pivoted  between  the  frames 
+acting  on  a   ratchet  wheel  mounted  between  the  great 
+wheel  and  barrel  ratchet  on  the  winding  arbor.  The

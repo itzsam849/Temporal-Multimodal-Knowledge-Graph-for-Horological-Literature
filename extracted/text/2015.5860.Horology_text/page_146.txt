@@ -1,0 +1,35 @@
+ELECTRICAL  CLOCKS 
+its  maximum  velocity ;   whilst,  in  the  other  two  instances, 
+impulse  is  given  at  the  commencement  of  the  beat,  ceasing 
+soon  after  crossing  the  line  of  centres.  The  “   Steuart  ” 
+clock  is  similar  in  this  respect,  but  differs  in  three  other 
+important  aspects — the  impulse  is  continued  farther  across 
+the  line  of  centres,  delivered  as  frequently  as  at  alternate 
+beats,  or  even  every  beat,  and  the  pendulum  is  entirely 
+relieved  of  the  work  of  unlocking.  The  “   Princeps,”  how- 
+ever, stands  in  contrast  to  the  rest,  first,  inasmuch  as  impulse 
+is  delivered  only  during  a   short  period  before  the  pendulum 
+reaches  the  line  of  centres,  and,  secondly,  that  the  pendulum 
+has  to  raise  side  contact  springs  at  every  beat.  The  friction 
+introduced  by  these  contact  springs  suggests  a   similarity 
+to  the  unlocking  friction  of  a   mechanical  escapement,  but 
+whereas  the  latter  presents  point  contact,  the  springs  of  the 
+former  are  affected  by  frictional  resistance.  This  condition 
+may,  however,  be  regarded  as  constant,  particularly  as  it 
+occurs  with  each  vibration. 
+As  emphasised  in  Chapter  III,  on  Pendulums,  the  ideal 
+for  which  one  strives  in  order  to  ensure  vibrations  as  nearly 
+perfect  as  possible,  is  to  remove  every  particle  of  obstruction 
+or  interference  with  the  beat.  The  series  of  mechanisms 
+just  described,  with  the  exception  of  the  motor- wound 
+ordinary  clocks,  do  approach  very  closely  that  free  pendu- 
+lum ideal,  provided  that  the  essential  feature  of  good  work- 
+manship is  maintained. 
+Electro-magnetic  Impulse  Clocks.  Clocks  of  the 
+primary  group  following  the  second  category,  namely,  those 
+in  which  the  pendulum  receives  impulse  through  an  electro- 
+magnetic agency,  are  by  no  means  uncommon.  Bain’s 
+clocks,  one  of  which  was  described  in  the  early  part  of  this 
+chapter,  were  of  this  type.  An  objectionable  feature  is 
+that  the  pendulum  is  open  to  the  effect  of  any  disturbing 
+influence  due  to  fluctuation  in  the  electric  current,  with

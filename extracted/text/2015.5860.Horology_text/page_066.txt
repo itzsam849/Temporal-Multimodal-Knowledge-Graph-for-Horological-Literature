@@ -1,0 +1,19 @@
+CLOCK  ESCAPEMENTS  47 
+The  Recoil' Escapement.  The  recoil,  or  anchor  escape- 
+ment, as  it  was  originally  called,  is  shown  in  Fig.  20.  This 
+was  invented  by  the  eminent  scientist.  Dr.  Hooke  (1635- 
+1703),  about  the  year  1656  and  apparently  almost  immedi- 
+ately after  the  introduction  of  the  pendulum.  From  that 
+time  to  the  present  it  has  remained  the  most  used  form  of 
+escapement  in  domestic  clocks  and  there  has  been  very 
+little  deviation  from  the  original  design. 
+Fig.  20. — The  recoil  clock  escapement. 
+The  figure  shows  the  pallets  embracing  an  arc  amounting 
+to  the  space  of  yf  teeth  of  a   ratchet-toothed  escape  wheel. 
+The  wheel  has  30  teeth,  so  that  the  pallet  angle  AOB  is 
+90° ;   and  the  pallet  staff  centre  P   is  given  by  the  inter- 
+section of  lines  CP,  DP,  which  are  tangential  to  the  circle 
+representing  the  wheel  circumference  at  the  points  where 
+this  circle  is  cut  by  OA,  OB.  The  acting  surfaces  of  the 
+pallets  cover  an  angle  of  2^°  on  either  side  of  the  radii  OA, 
+OB,  making  each  41°  in  all.  In  addition  to  this  4i®,  1°  is

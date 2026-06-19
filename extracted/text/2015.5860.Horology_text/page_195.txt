@@ -1,0 +1,24 @@
+i68  HOROLOGY 
+so  that  the  total  length  of  the  theoretical  terminal  is : — 
+RP  -f-  PL  =   4*  175^  I'544^ 
+=   5719  X   3-1416 
+=   18  mm.  (approx.). 
+To  this  must  be  added  the  amount  required  for  the 
+connecting  piece,  LS,  which  completes  the  overcoil  in 
+bringing  it  up  to  the  stud. 
+The  aim  of  the  springer  is  to  obtain  accurate  time  with 
+the  index  at  the  middle  position  on  the  scale ;   that  is  where 
+Fig.  73. — Illustrating  another  theoretical  terminal  often 
+met  with  and  evolved  by  Phillips. 
+the  curb  pins  are  shown  in  the  figure.  With  the  balance 
+at  rest,  the  outer  coil  of  the  spring,  whether  an  overcoil  or 
+flat,  should  be  midway  between  the  pins,  with  the  smallest 
+possible  clearance  for  freeing  the  blade.  During  the 
+process  of  timing  the  index  must  remain  on  the  line  of 
+centres.  The  fitting  of  a  balance-spring  with  a   theoretical 
+terminal  in  accordance  with  the  rules  laid  down  involves 
+quite  a   number  of  considerations  which  render  close 
+counting  to  time  in  the  preliminary  work  superfluous. 
+The  usual  procedure  is  reversed  and  by  means  of  the 
+balance  screws  the  weight  is  altered  either  way  until  it 
+conforms  to  the  required  number  of  beats.

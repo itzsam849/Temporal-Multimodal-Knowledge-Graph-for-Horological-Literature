@@ -1,0 +1,35 @@
+ELECTRICAL  CLOCKS 
+such  a  clock  of  his  construction  was  for  many  years  in  use 
+at  the  Royal  Observatory,  Greenwich. 
+It  was  not,  however,  until  1895  that  electrical  horology 
+commenced  to  advance  commercially.  In  that  year  and 
+in  1897  the  “   Synchronome  ”   Co.  (then  Bowell  and  Hope- 
+Jones)  patented  their  earliest  forms  of  gravity  impulse 
+transmitter.  Numerous  developments  on  similar  lines 
+came  along  in  the  decade  which  followed,  notably,  the 
+Standard  Time  Co.’s  transmitters  and  the  “   Pulsynetic,” 
+whilst  in  the  “   Lowne  ”   primary  a  propulsion  spring 
+impulse  was  adopted.  The  recently  introduced  “Prin- 
+ceps  ”   primary  is  somewhat  different  in  principle  from 
+those  just  mentioned,  but  in  this  instance  also  impulse  is 
+provided  by  a   spring.  All  these  systems,  excepting  the 
+“   Princeps,”  employ  a   count  wheel,  which  is  operated  with 
+the  swing  of  the  pendulum  and  determines  the  equal 
+intervals  necessary  for  applying  impulse.  Generally  these 
+intervals  are  of  30  seconds’  duration.  The  chief  feature  to 
+notice  is,  however,  that  by  employing  a  mechanically 
+liberated  impulse  of  constant  force  and  period  the  pendulum 
+is  rendered  free  of  any  disturbing  influence  due  to  fluctua- 
+tion of  either  voltage  or  supply  of  electric  current. 
+The  “   Synchronome  ’’  Primary.  Fig.  42  illustrates 
+diagrammatically  the  system  patented  by  the  Synchronome 
+Co.  The  pendulum  rod,  P,  carries  a   projection,  M,  the 
+extremity  of  which  forms  an  impulse  plane  for  the  roller,  R, 
+pivoted  on  the  bell-crank  lever,  L.  Extending  from  the 
+projection,  M,  a  light  pawl  with  a  hooked  end  passes  over 
+the  ratchet-shaped  teeth  of  the  count  wheel,  W ,  as  the 
+pendulum  swings  to  the  left,  but  gathers  up  a   tooth  on  its 
+return.  The  wheel  has  15  teeth  and  is  advanced  one  tooth 
+with  every  double  beat,  back  action  being  checked  by  the 
+jumper,  /,  so  that  a   complete  rotation  is  made  every  half 
+minute.  A   finger,  F,  rotates  with  the  wheel  and  once  in

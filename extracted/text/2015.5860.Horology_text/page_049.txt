@@ -1,0 +1,38 @@
+30  HOROLOGY 
+negative  coefficient  of  expansion,  i.e.,  to  expand  in  cold 
+and  contract  in  heat. 
+•  A   very  effective  way  of  constructing  the  pendulum  is 
+shown  in  Fig.  ii.  A   cylindrical  steel  bob  drilled  length- 
+wise to  admit  the  invar  rod  is  bored  wider  from  the  bottom 
+to  the  centre  so  as  to  provide  a   seating  for  a   short  steel 
+pipe  forming  the  upper  part  of  the  rating  nut.  The  foot 
+of  the  rod  is  tapped  and  received  at 
+the  top  of  the  pipe.  The  changes 
+in  the  bob  are  thus,’ as  in  the  zinc 
+and  steel  pendulum,  independent  of 
+the  behaviour  of  the  rod,  and  the 
+short  pipe  and  extra  washers,  if  neces- 
+sary, form  a   means  of  compensating 
+the  effect  of  temperature  on  the 
+suspension  spring. 
+Free  Pendulums.  The  demand 
+for  the  greatest  possible  accuracy  in 
+astronomical  work  has  given  rise  to 
+considerable  scientific  effort  in  the 
+endeavour  to  obtain  a   pendulum  per- 
+^   ^   fectly  free  from  external  disturbing 
+Fig.  II.— "Invar”  Com-  .   _ 
+ i  i  r   •  ° 
+pensation;  showing  the  influences,  particularly  that  of  inter- 
+method  of  supporting  . 
+the  bob.  ference  of  the  escapement. 
+In  1891,  Dr.  Siegmund  Riefler,  of 
+Munich,  produced  a  clock  with  a   free  escapement  and  a 
+mercurial  pendulum  with  a   mannesmann-steel  rod,  which 
+has  achieved  very  remarkable  success  in  this  respect, 
+The  impulse  is  delivered  to  the  pendulum  through  the 
+suspension  spring  and  consequently  the  usual  crutch  acting 
+on  the  rod  is  absent.  Fig.  12  shows  a  front  and  side  view 
+of  the  method  of  supporting  the  pendulum.  Two  escape 
+wheels,  one,  E^,  with  radial  acting  faces  to  the  teeth  for 
+locking  and  the  other,  E,  with  sloping  acting  faces  for

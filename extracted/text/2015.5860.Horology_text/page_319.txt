@@ -1,0 +1,125 @@
+INDEX 
+Repeaters,  minute,  227,  233 
+quarter,  222 
+Riefler,  Dr.  51EGMUND,  OF  Munich, 
+30,  33 
+Right  Ascension,  ii,  18 
+Rigid  attachment  (mainsprings, 
+watch),  196 
+Rocking-bar  keyless  mechanisms,  197 
+Ruby  cylinder  (see  Cylinder  escape- 
+ment), 175 
+Ruby  pin  (see  Lever  escapements), 
+179 
+Ruby  roller  (see  Duplex  escapement), 
+176 
+Rudd,  R.  J.,  36 
+SAND  glass,  20 
+ScHLEssER,  Ed.,  34  * 
+Science  Museum,  South  Kensington, 
+21,  22,  25,  53,  107 
+Secondaries,  electrical,  107,  126 
+multiple  .working  (“Princeps’* 
+system),  129 
+“   Princeps,”  128 
+“   Silectock,"  128 
+Secondaries,  “   Synchronome,"  127 
+Selenium  cells  (Schlesser's  pendulum), 
+34 
+Semi-equidistant  lockings  (see  Lever 
+escapements),  187 
+Sensible  horizon,  13 
+Set-hand  lever  (keyless),  209 
+Set-hand  piece  (keyless),  209 
+Shaft  (keyless,  see  Stem), 
+Shepherd,  Charles,  108 
+Shipper  (keyless),  208 
+Shipper  bar  (keyless),  208 
+Shipper  lever  (keyless),  208 
+Shipper  spring  (keyless),  208 
+Shortt,  W.  H.,  36 
+Sidereal  time  : 
+defined,  2 
+observations  for  time  checking,  10, 
+18 
+“   Silectock  ”   secondary,  128 
+Simple  harmonic  motion  (see  Har- 
+monic motion). 
+Single-beat  escapements  : 
+chronometer,  248 
+duplex,  176 
+Single-roller  (see  Lever  escapements), 
+180,  185 
+Sizes,  watch  movements,  135 
+of  wheels  and  pinions  (see  Gearing 
+or  Trains). 
+Sleeve  (keyless),  207 
+Sliding-pinion  (keyless),  201,  204,  208 
+Snail  (clock),  hour,  92,  96,  99 
+fchiming  clock),  quarter  99 
+(repeater),  half-quarter,  232 
+hour,  224,  226 
+minute,  228 
+quarter,  224,  232 
+Solar  noon,  8 
+Solar  time  : 
+defined,  3 
+mean,  4 
+observations  for  time  checking,  9 
+Solstice,  5 
+Split-seconds  chronographs,  214 
+Split-seconds  wheel  (chronograph), 
+.  216 
+Spring-detent,  245,  248 
+Spring-driven  clocks,  78,  84 
+Spring  impulse  (see  Impulse). 
+Stackfreed,  82 
+Standard  Time  Co.'s  Transmitter, 
+the,  109,  112,  1 18 
+Start  lever  (chronograph),  21 1 
+Stem  (keyless),  201,  207 
+Stem  bridge  (keyless),  203  • 
+“   Steuart  "   continuous  motion  clock, 
+1 1 7,  1 19 
+Stop  watches,  centre-seconds,  210 
+Stop-works,  clocks,  83 
+watches,  194 
+Straight-line  escapement  (see  Lever 
+escapements),  185 
+IfxRASSER,  Professor  L.,  of  Glas- 
+HUTTE,  32 
+Stress  and  strain,  149 
+Striking  clocks,  87 
+watches,  220 
+Striking  mechanisms  : 
+locking-plate  for  French  clocks,  90 
+long-case  clocks,  87 
+turret  clocks,  92,  102 
+watches,  220 
+rack,  for  carriage  clocks,  96 
+chiming  clocks,  98 
+French  clocks,  94 
+long-case  clocks,  92 
+Stud  and  index,  movable,  170 
+Sully,  23 
+Sundial,  9,  21 
+Surprise-piece  (repeater),  224, 227, 229 
+Surveying  chronographs,  256 
+Surveying  chronometers,  256 
+Suspension,  centre  of  (pendulum), 
+26,  39 
+molecular  friction  in,  27 
+Swiss  watches : 
+calibres  and  movement  sizes,  135 
+designing  and  planning  of  move- 
+ments, 143 
+trains  and  motion  works,  1 39 
+Synchronising  electrically,  130 
+Synchronome  Company,  the,  37,  109 
+Synchronome  "   primary,  37,  109, 
+118 
+secondary,  127 
+Taylor,  171,  238 
+Telescope,  lo 
+Temperature  error  and  compensation 
+(see  ]5alfipc^9  apd  Pepdplums).

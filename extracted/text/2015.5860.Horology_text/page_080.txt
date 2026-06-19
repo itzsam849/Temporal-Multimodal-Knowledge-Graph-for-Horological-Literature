@@ -1,0 +1,35 @@
+TRAINS,  MOTION  WORKS  AND  GEARING  6i 
+shall  be  of  equal  pitch.  Pitch  may  also  be  regarded  as  the 
+length  of  an  arc  of  the  pitch  circle  derived  from  dividing 
+the  circumference  equally  into  as  many  parts  as  the  wheel 
+has  teeth  and,  owing  to  the  fact  that  equal  arcs  must  be 
+passed  over  in  equal  times,  the  ratio  of  the  length  of  the 
+arcs  to  their  respective  diameters  must  vary  as  the  circum- 
+ferences to  each  other.  The  velocity  ratio  is  inversely 
+proportional  to  the  radii,  diameters  or  circumferences. 
+The  Epicycloid  and  Hypocycloid.  In  clockwork,  the 
+essential  feature  of  reducing  friction  to  a   minimum,  com- 
+bined with  the  necessity  of  ensuring  perfectly  even  pro-^ 
+pulsion,  is  realised  by  adopting  a   system  of  engagement 
+which  provides  for  the  automatic  adjustment  of  the  sur- 
+faces in  contact.  Two  very  important  geometrical  curves 
+are  involved  in  forming  the  teeth  in  such  a   way  as  to  produce 
+this  uniformity  of  rotation,  or  a   uniform  “   lead  ”   as  it  is 
+described,  viz.,  the  “   epicycloid  ”   and  the  “   hypocycloid.” 
+The  epicycloid  is  a   curve  traced  by  a  point  on  the  cir- 
+cumference of  a   circle  which  is  presumed  to  be  rolling  at  a 
+uniform  speed  upon  the  circumference  of  another  circle. 
+A   hypocycloid,  on  the  other  hand,  is  a   curve  traced  by  a 
+point  on  the  circumference  of  a   circle  rolling  on  the  inside 
+of  the  circumference  of  another. 
+The  addenda  of  the  teeth  of  a   wheel  follow  the  epicy- 
+cloidal  curve  and  the  flanks  of  a   pinion  which  it  drives  are 
+hypocycloidal,  in  each  case  originating  from  the  same  rolling 
+circle. 
+In  the  case  of  the  hypocycloid,  it  happens  that  if  the 
+diameter  of  the  rolling  circle  is  one-half  that  of  the  pitch 
+circle,  then  the  path  described  by  a   point  on  the  roller 
+becomes  a   radial  line.  Now,  if  the  pinion  is  provided  with  a 
+radial  flank  to  its  leaf,  it  follows  that  the  addendum  of  the 
+wheel  tooth  should  be  formed  by  an  epicycloidal  curve 
+whose  roller  has  a   diameter  equal  to  half  the  pitch  diameter

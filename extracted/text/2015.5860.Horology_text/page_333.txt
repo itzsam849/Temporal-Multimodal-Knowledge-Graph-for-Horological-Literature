@@ -1,0 +1,44 @@
+SUPPLEMENT 
+with  a   module  of  0*25  has  a   diametral  pitch  of  =   ioi*6. 
+• 
+ ^ 
+ 0-25 
+The  distance  of  centres  of  a   pair  of  wheels  equals  the  sum 
+of  the  respective  pitch*  radii.  Since  pitch  diameter  is 
+equal  to  the  number  of  teeth  x   ^module,  then  the  distance 
+of  centres 
+sum  of  teeth  in  the  two  wheels 
+X   module 
+(I) 
+„   1  •  1  1-  •  • 
+ 1  number  of  teeth  , 
+Or,  as  the  pitch- diameter  is  equal  to  -r. 
+ 5 — ; — 
+then 
+^ 
+ '■  diametral  pitch 
+the  distance  of  centres  is  also 
+• 
+ _   
+f,  (sum  of  the  teeth)  .  . 
+diametral  pitch  ’  ’  '  '  ' 
+Simply  for  the  purpose  of  comparing  the  two  methods,  let 
+it  be  assumed  that  a   wheel  and  pinion  of  60  and  10  have  a 
+module  of  0-25  or  a  diametral  pitch  of  ioi-6,  then  the 
+distance  of  centres  can  be  arrived  at  thus, 
+(1)  X   0-25  =   8-75  mm. 
+(2)  =   °’3445  inch  (=  875  mm.). 
+N.B. — In  the  formula  at  the  top  of  page  64  the  doubling 
+of  the  addenda  has  inadvertently  been  omitted.  The 
+semi-circular  roundings  have  addenda  one-sixth  of  the 
+circular  pitch,  so  that  the  full  diameter  is : 
+.  ,  ,.  /circular  pitchx  /  ,  ,  c.p.\ 
+pitch  diameter  4-  2 
+ ^   j 
+  
+or  (^p.d.  4-  j- 
+Similarly  the  epicycloidal  case  may  be  treated  thus : 
+(p.d.  4-  I   
+c.p.),  but  this  for  practical  purposes  must  be 
+considered  only  in  an  approximate  sense  subject  to  certain 
+variations.

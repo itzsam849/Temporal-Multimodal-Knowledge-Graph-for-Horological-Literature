@@ -1,0 +1,36 @@
+TIME  MEASUREMENT 
+9 
+the  numerical  difference  is  known  as  the  “   equation  of 
+time.”  The  maximum  differenc'e  before  or  after  the  clock 
+amounts  to  approximately  15  minutes  mean  solar  time 
+(M.S.T,).  The  days  on  or  about  which  the  clock  and  sun 
+agree  are  April  15  th,  June  15  th,  August  31st  and  December 
+24th.  These  dates  vary  slightly  owing  to  the  fact  that 
+the  year  does  not  consist  of  an  exact  number  of  days.  The 
+duration  of  the  solar  year  is  365  days  5  hours  48  minutes 
+48  seconds,  so  that,  taking  the  year  as  365  days  involves  the 
+reckoning  of  an  extra  day  once  in  four  (leap  year),  and  a 
+further  adjustment  by  missing  this  extra  day  (as  in  the  year 
+1900)  three  times  in  every  four  centuries.  The  differences 
+constituting  the  equation  of  time  depend  upon  two  factors 
+— the  position  of  the  earth  in  its  orbit  and  the  obliquity  of 
+the  ecliptic. 
+The  equation  of  time  for  any  day  in  the  year  is  set  out, 
+amongst  quantities  of  other  valuable  information  about 
+celestial  bodies,  in  an  official  annual  publication,  The 
+Nautical  Almanac.  This  wonderful  book  of  figures  is 
+essential  to  anyone  wishing  to  make  accurate  observations 
+wherewith  to  check  the  time  of  his  clocks. 
+Checking  a   Clock  by  Solar  Observation.  A   simple 
+illustration  to  show  how  a   clock  may  be  checked  by  solar 
+observation,  at  the  same  time  showing  the  factors  which 
+have  to  be  employed,  is  as  follows : — 
+The  observer  must  first  of  all  possess  a   good  sundial  very 
+carefully  planted  and  graduated.  He  notes  the  instant 
+the  shadow  arrives  on  the  XII  line  (observer’s  local  solar 
+noon)  and  immediately  reads  the  time  by  his  mean  time 
+clock,  or  if  the  clock  is  not  conveniently  near  to  the  sun- 
+dial, his  mean  time  watch.  He  then  turns  up  the  equation 
+of  time  for  the  particular  day  and,  if  his  station  is  situated 
+on  the  Greenwich  meridian,  he  simply  applies  the  correction 
+and  compares  the  result  with  his  clock.  If,  however,  his
