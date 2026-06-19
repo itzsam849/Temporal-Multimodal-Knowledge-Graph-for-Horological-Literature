@@ -63,6 +63,8 @@ extracted/**/*
 !extracted/.gitkeep
 !extracted/image_metadata/.gitkeep
 !extracted/reports/.gitkeep
+!extracted/clip_captions/.gitkeep
+!extracted/clip_metadata/.gitkeep
 
 # Planned pipeline outputs
 vectorstore/
