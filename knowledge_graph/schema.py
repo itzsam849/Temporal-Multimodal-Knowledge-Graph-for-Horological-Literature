@@ -1,0 +1,89 @@
+"""Horological knowledge graph schema constants."""
+
+from __future__ import annotations
+
+# Neo4j node labels
+LABEL_BRAND = "Brand"
+LABEL_MOVEMENT = "Movement"
+LABEL_COMPONENT = "Component"
+LABEL_COMPLICATION = "Complication"
+LABEL_MODEL = "Model"
+LABEL_HISTORICAL_EVENT = "HistoricalEvent"
+LABEL_YEAR = "Year"
+LABEL_TECHNICAL_CONCEPT = "TechnicalConcept"
+LABEL_PERSON = "Person"
+LABEL_IMAGE = "Image"
+LABEL_TABLE = "Table"
+LABEL_TEXT_CHUNK = "TextChunk"
+
+ALL_NODE_LABELS = (
+    LABEL_BRAND,
+    LABEL_MOVEMENT,
+    LABEL_COMPONENT,
+    LABEL_COMPLICATION,
+    LABEL_MODEL,
+    LABEL_HISTORICAL_EVENT,
+    LABEL_YEAR,
+    LABEL_TECHNICAL_CONCEPT,
+    LABEL_PERSON,
+    LABEL_IMAGE,
+    LABEL_TABLE,
+    LABEL_TEXT_CHUNK,
+)
+
+# Entity type (extractor) -> Neo4j label
+ENTITY_TYPE_TO_LABEL: dict[str, str] = {
+    "Brand": LABEL_BRAND,
+    "Movement": LABEL_MOVEMENT,
+    "Component": LABEL_COMPONENT,
+    "Watch Component": LABEL_COMPONENT,
+    "Complication": LABEL_COMPLICATION,
+    "Watch Model": LABEL_MODEL,
+    "Model": LABEL_MODEL,
+    "Historical Event": LABEL_HISTORICAL_EVENT,
+    "HistoricalEvent": LABEL_HISTORICAL_EVENT,
+    "Technical Concept": LABEL_TECHNICAL_CONCEPT,
+    "TechnicalConcept": LABEL_TECHNICAL_CONCEPT,
+    "Person": LABEL_PERSON,
+    "Person/Inventor": LABEL_PERSON,
+    "Inventor": LABEL_PERSON,
+    "Year": LABEL_YEAR,
+}
+
+# Relationship types
+REL_INTRODUCED = "INTRODUCED"
+REL_INTRODUCED_IN = "INTRODUCED_IN"
+REL_USES = "USES"
+REL_CONTAINS = "CONTAINS"
+REL_REGULATES = "REGULATES"
+REL_WORKS_WITH = "WORKS_WITH"
+REL_PART_OF = "PART_OF"
+REL_EVOLVED_FROM = "EVOLVED_FROM"
+REL_REPLACED_BY = "REPLACED_BY"
+REL_INVENTED_BY = "INVENTED_BY"
+REL_DEVELOPED_BY = "DEVELOPED_BY"
+REL_RELATED_TO = "RELATED_TO"
+REL_PRECEDES = "PRECEDES"
+REL_SUCCEEDED_BY = "SUCCEEDED_BY"
+REL_MENTIONED_IN = "MENTIONED_IN"
+REL_DEPICTS = "DEPICTS"
+REL_EXPLAINED_IN = "EXPLAINED_IN"
+REL_DESCRIBED_IN = "DESCRIBED_IN"
+
+TEMPORAL_RELATIONSHIPS = frozenset(
+    {
+        REL_PRECEDES,
+        REL_SUCCEEDED_BY,
+        REL_EVOLVED_FROM,
+        REL_REPLACED_BY,
+        REL_INTRODUCED_IN,
+    }
+)
+
+MULTIMODAL_RELATIONSHIPS = frozenset(
+    {
+        REL_DEPICTS,
+        REL_EXPLAINED_IN,
+        REL_DESCRIBED_IN,
+    }
+)
