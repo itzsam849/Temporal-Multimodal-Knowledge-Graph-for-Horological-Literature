@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+credentials.json
+secrets.json
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.cursor/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Logs
+*.log
+logs/
+
+# Project data (large / generated)
+data/**/*.pdf
+data/pdfs/**/*.pdf
+!data/.gitkeep
+!data/pdfs/.gitkeep
+
+# Extracted artifacts (regenerate with ingestion scripts)
+extracted/**/*
+!extracted/.gitkeep
+!extracted/image_metadata/.gitkeep
+!extracted/reports/.gitkeep
+
+# Planned pipeline outputs
+vectorstore/
+graphs/
+*.faiss
+*.index
+
+# ML / embedding model caches
+.cache/
+models/
+.huggingface/
+
+# Neo4j (if run locally)
+neo4j/
+*.db
+
+# Streamlit
+.streamlit/secrets.toml
